@@ -21,6 +21,13 @@ Scene keys (edit.json) for these layouts:
   behind_text: "AIRDROP"                  word_behind (also allowed on same_world / living)
   behind_color: "#FFFFFF@0.22"
   notes: ["Bluetooth = find", ...]        notes_beside (first line gets the highlighter)
+  divider: runner | snake | plane | dots   same_world / word_behind / living / notes_beside: ST3 living divider
+  end_fx: vanish | vanish_card            EN1: speaker blows away as particles after the last frame (+ sound);
+                                          vanish_card: the dots then gather into a follow card (DP, name, Follow)
+  vanish_sound: vanish_sand               Brand Kit/sfx name: vanish_sand | vanish_chime (creator's picks) | vanish_sparkle
+  card_sound: card_ding                   sound as the card appears: card_ding (1st choice) | card_soft (2nd, A/B after
+                                          a few videos) | card_swell (3rd) | card_pop (rejected) | none
+  card_name / card_handle / card_dp       follow card text and DP image (default DP = cut from the speaker's head)
 """
 import hashlib
 import math
@@ -29,7 +36,7 @@ import subprocess
 import tempfile
 from pathlib import Path
 
-from . import config, util
+from . import config, stfx, util
 
 LAYOUTS = ("same_world", "inside", "word_behind", "framed_card", "notes_beside", "living")
 LIGHT_BGS = {"paper", "ruled", "pencils"}
@@ -289,12 +296,35 @@ def _fade_png(w, h, edge=0.2):
 
 
 # ---------------------------------------------------------------- filter graph
-def compose(seg, info, seg_len, W, H, fc, extra):
+def _vanish_frame(seg, src, seg_len, pw, ph, dur):
+    """Speaker frame + mask at the moment the vanish starts, sized pw x ph."""
+    from PIL import Image
+    ramp = seg["_ramp"]; m0 = min(r[0] for r in ramp)
+    t_left = dur; ts = ramp[-1][1]                     # walk back `dur` output-seconds through the ramp
+    for ra, rb, sp in reversed(ramp):
+        span = (rb - ra) / sp
+        if t_left <= span:
+            ts = rb - t_left * sp; break
+        t_left -= span; ts = ra
+    tmp = CACHE / "vanish_tmp"; tmp.mkdir(parents=True, exist_ok=True)
+    util.ff("-ss", f"{ts:.3f}", "-i", str(src), "-frames:v", "1", str(tmp / "f.png"))
+    util.ff("-ss", f"{max(0, ts - m0):.3f}", "-i", str(mask_video(src, m0, max(r[1] for r in ramp))), "-frames:v", "1", str(tmp / "m.png"))
+    f = Image.open(tmp / "f.png").convert("RGB").resize((pw, ph), Image.LANCZOS)
+    m = Image.open(tmp / "m.png").convert("L").resize((pw, ph), Image.LANCZOS)
+    return f, m
+
+
+def compose(seg, info, seg_len, W, H, fc, extra, src=None):
     """[sv] = raw speaker frames, [cm] = their mask. Builds the layout and returns the output label."""
     lay = seg["layout"]
     s = W / config.W
     band = H // 2 // 2 * 2
     FPS = config.FPS
+    # EN1 vanish happens AFTER the last frame of the scene (the scene gets vanish_dur longer)
+    van = seg.get("end_fx") in ("vanish", "vanish_card") and src is not None
+    tv = seg_len
+    if van:
+        seg_len = seg_len + stfx.vanish_len(seg)
 
     def inp(args):
         idx = 1 + extra.count("-i")
@@ -362,6 +392,13 @@ def compose(seg, info, seg_len, W, H, fc, extra):
         fc.append(f"[{ni}:v]format=rgba,trim=duration={seg_len:.3f}[cn];{cur}[cn]overlay={int(70 * s)}:{band}[cnt]")
         cur = "[cnt]"
 
+    # ST3 living divider (same_world / word_behind / living / notes_beside), under the person
+    if seg.get("divider") in stfx.DIVIDERS and lay in ("same_world", "word_behind", "living", "notes_beside"):
+        dv, dh = stfx.divider_clip(seg["divider"], W, s, float(seg.get("_t0", 0)), seg_len, float(seg.get("_total", seg_len)))
+        di = inp(["-i", str(dv)])
+        fc.append(f"[{di}:v]format=rgba[cdv];{cur}[cdv]overlay=0:{band - dh // 2}:eof_action=pass[cdd]")
+        cur = "[cdd]"
+
     # person size + place
     iw, ih = info["width"], info["height"]
     if lay == "inside":
@@ -379,6 +416,7 @@ def compose(seg, info, seg_len, W, H, fc, extra):
     fc.append(f"[sv]fps={FPS},scale={pw}:{ph},setsar=1,format=rgba[cps];"
               f"[cm]fps={FPS},format=gray,scale={pw}:{ph},gblur=sigma={max(0.6, 1.2 * s):.2f}[cpm];"
               f"[cps][cpm]alphamerge,split=3[cp0][cp1][cp2]")
+    en = f":enable='lt(t,{tv:.3f})'" if van else ""
     rim = seg.get("cut_rim", "auto")
     if rim == "auto":
         rim = "white" if light else "glow"
@@ -386,22 +424,36 @@ def compose(seg, info, seg_len, W, H, fc, extra):
     if light:
         fc.append(f"[cp1]alphaextract,gblur=sigma={24 * s:.1f},lut=c0='val*0.26'[csa];"
                   f"color=c=0x3C2D19:s={pw}x{ph}:r={FPS}:d={seg_len:.3f},format=rgba[csc];[csc][csa]alphamerge[csh];"
-                  f"{cur}[csh]overlay={x - int(26 * s)}:{y + int(16 * s)}[cs]")
+                  f"{cur}[csh]overlay={x - int(26 * s)}:{y + int(16 * s)}{en}[cs]")
         cur = "[cs]"
     else:
         fc.append("[cp1]nullsink")
     if rim == "white":
         fc.append(f"[cp2]alphaextract,dilation,dilation,dilation,gblur=sigma={1.6 * s:.2f}[cra];"
                   f"color=c=0xFFFFFF:s={pw}x{ph}:r={FPS}:d={seg_len:.3f},format=rgba[crc];[crc][cra]alphamerge[crm];"
-                  f"{cur}[crm]overlay={x}:{y}[cr]")
+                  f"{cur}[crm]overlay={x}:{y}{en}[cr]")
         cur = "[cr]"
     elif rim == "glow":
         col = seg.get("cut_glow", "#4DA3FF").replace("#", "0x")
         fc.append(f"[cp2]alphaextract,dilation,dilation,dilation,dilation,gblur=sigma={8 * s:.1f},lut=c0='min(255,val*1.5)'[cra];"
                   f"color=c={col}:s={pw}x{ph}:r={FPS}:d={seg_len:.3f},format=rgba[crc];[crc][cra]alphamerge[crm];"
-                  f"{cur}[crm]overlay={x}:{y}[cr]")
+                  f"{cur}[crm]overlay={x}:{y}{en}[cr]")
         cur = "[cr]"
     else:
         fc.append("[cp2]nullsink")
+    if van:      # EN1: freeze the speaker at tv and blow them away as particles
+        dur = seg_len - tv
+        fr, mk = _vanish_frame(seg, src, seg_len, pw, ph, 1.0 / FPS)
+        if seg["end_fx"] == "vanish_card":
+            dp = seg.get("card_dp")
+            vv = stfx.vanish_card_video(fr, mk, W, H, x, y, s, name=seg.get("card_name", "Sriraj Speaks"),
+                                        handle=seg.get("card_handle", "@srirajspeaks"),
+                                        dp_path=str(config.ROOT / dp) if dp and not str(dp).startswith("/") else dp)
+        else:
+            vv = stfx.vanish_video(fr, mk, W, H, x, y, dur, s)
+        vi = inp(["-i", str(vv)])
+        fc.append(f"{cur}[cp0]overlay={x}:{y}{en}[cpv];[{vi}:v]format=rgba,setpts=PTS-STARTPTS+{tv:.3f}/TB[cvn];"
+                  f"[cpv][cvn]overlay=0:0:eof_action=pass,trim=duration={seg_len:.3f},format=yuv420p[lay]")
+        return "[lay]"
     fc.append(f"{cur}[cp0]overlay={x}:{y},trim=duration={seg_len:.3f},format=yuv420p[lay]")
     return "[lay]"

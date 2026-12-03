@@ -113,8 +113,82 @@ def boom():
     return _norm(s * np.exp(-t / 0.35) * np.minimum(1, t / 0.003))
 
 
+def vanish_sparkle(d=1.3):
+    """Soft glittery shimmer: many tiny high bell blips that thin out, over airy hiss."""
+    n = int(d * SR); t = np.arange(n) / SR; x = np.zeros(n)
+    for _ in range(70):
+        t0 = rng.uniform(0, d * 0.7); f = rng.uniform(2500, 7000); m = int(0.12 * SR); i = int(t0 * SR)
+        if i + m < n:
+            tt = np.arange(m) / SR
+            x[i:i + m] += np.sin(2 * np.pi * f * tt) * np.exp(-tt / 0.03) * rng.uniform(.2, .6) * (1 - t0 / d)
+    air = _bp(_noise(n), 4000, 12000) * 0.25 * np.minimum(1, t / 0.08) * np.exp(-t / 0.5)
+    return _norm(x + air, 0.7)
+
+
+def vanish_sand(d=1.2):
+    """Gentle sand / dust blowing away: soft filtered noise whose pitch slides down, slow fade."""
+    n = int(d * SR); t = np.arange(n) / SR
+    out = np.zeros(n); seg = int(0.05 * SR)
+    for i in range(0, n, seg):                       # band moves from bright to soft
+        k = i / n; lo, hi = 1200 - 900 * k, 6000 - 4500 * k
+        out[i:i + seg] = _bp(_noise(seg), lo, hi)
+    env = np.minimum(1, t / 0.05) * np.exp(-t / 0.45)
+    return _norm(out * env, 0.6)
+
+
+def vanish_chime(d=1.6):
+    """Magic chime: a short rising arpeggio of soft bells (no noise)."""
+    n = int(d * SR); x = np.zeros(n)
+    for k, f in enumerate([1046.5, 1318.5, 1568.0, 2093.0]):    # C6 E6 G6 C7
+        i = int(k * 0.07 * SR); tt = np.arange(n - i) / SR
+        x[i:] += (np.sin(2 * np.pi * f * tt) + 0.3 * np.sin(2 * np.pi * 2 * f * tt)) * np.exp(-tt / 0.35) * (0.9 - k * 0.12)
+    return _norm(x, 0.6)
+
+
+def card_pop(d=0.35):
+    """Soft bubbly pop for the follow card appearing."""
+    n = int(d * SR); t = np.arange(n) / SR
+    f = 380 + 900 * np.exp(-t / 0.04)
+    body = np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-t / 0.07)
+    tick = _bp(_noise(n), 3000, 8000) * np.exp(-t / 0.008) * 0.3
+    return _norm(body + tick, 0.7)
+
+
+def card_ding(d=1.2):
+    """One soft bell (fits the chime family): the card has arrived."""
+    n = int(d * SR); t = np.arange(n) / SR; f = 1568.0
+    x = (np.sin(2 * np.pi * f * t) + 0.25 * np.sin(2 * np.pi * 2.01 * f * t) + 0.12 * np.sin(2 * np.pi * 3 * f * t))
+    return _norm(x * np.minimum(1, t / 0.004) * np.exp(-t / 0.4), 0.45)
+
+
+def card_swell(d=0.7):
+    """Airy shimmer that swells up into the card (like the dust settling), no hard hit."""
+    n = int(d * SR); t = np.arange(n) / SR
+    env = np.sin(np.pi * np.clip(t / d, 0, 1)) ** 2
+    air = _bp(_noise(n), 3000, 9000) * 0.5
+    tone = np.sin(2 * np.pi * (1200 + 600 * t / d) * t) * 0.25
+    return _norm((air + tone) * env, 0.4)
+
+
+def card_soft(d=0.4):
+    """Very soft low 'thup', like a card landing on paper."""
+    n = int(d * SR); t = np.arange(n) / SR
+    f = 160 + 120 * np.exp(-t / 0.05)
+    body = np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-t / 0.09)
+    brush = _bp(_noise(n), 400, 2500) * np.exp(-t / 0.03) * 0.25
+    return _norm(body + brush, 0.5)
+
+
+def tap(d=0.12):
+    """Tiny UI tap (the Follow button being pressed)."""
+    n = int(d * SR); t = np.arange(n) / SR
+    return _norm(_bp(_noise(n), 1500, 6000) * np.exp(-t / 0.012) + np.sin(2 * np.pi * 1800 * t) * np.exp(-t / 0.02) * .5, 0.5)
+
+
 ALL = dict(record_scratch=record_scratch, camera_shutter=camera_shutter, typewriter=typewriter,
-           light_switch=light_switch, buzzer=buzzer, riser=riser, whoosh=whoosh, pop=pop, ding=ding, boom=boom)
+           light_switch=light_switch, buzzer=buzzer, riser=riser, whoosh=whoosh, pop=pop, ding=ding, boom=boom,
+           vanish_sparkle=vanish_sparkle, vanish_sand=vanish_sand, vanish_chime=vanish_chime, card_pop=card_pop, tap=tap,
+           card_ding=card_ding, card_swell=card_swell, card_soft=card_soft)
 
 
 def generate_all(out_dir=config.SFX):

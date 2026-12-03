@@ -24,13 +24,17 @@ Segment keys (times in seconds):
   face_zoom: 1.0               split only: zoom into the speaker half (1.2 = tighter on the face)
   pip_pos: br | bl | tr | tl   pip only: bubble corner (default br)
   pip_size: 360                pip only: bubble diameter in px
+  pip_progress: true           pip only: ST2 ring around the bubble fills with the whole video's progress
+  divider: line | runner | snake | plane | dots   split / same_world / living / notes_beside: ST3 living divider
+  end_fx: vanish | vanish_card cut-out layouts only: EN1 speaker breaks into particles after the last frame;
+                               vanish_card = the dots gather into a follow card (keys in cutout.py)
   layout: same_world | inside | word_behind | framed_card | notes_beside | living
                                cut-out layouts (room removed, Brand Kit/layouts L5-L10): keys in cutout.py
 """
 import json
 from pathlib import Path
 
-from . import config, cutout, util
+from . import config, cutout, stfx, util
 from .faces import subject_center_x, subject_center_y
 
 XFADE = {"flash": "fadewhite", "fade": "fade", "fadeblack": "fadeblack", "whip": "smoothleft",
@@ -183,7 +187,24 @@ def render_segment(seg, out, preview=False):
         vout = _layout(seg, src, info, a, b, seg_len, W, H, fc, extra, preview)
     elif is_cut:
         seg_len = sum((rb - ra) / sp for ra, rb, sp in ramp)
-        vout = cutout.compose(seg, info, seg_len, W, H, fc, extra)
+        seg["_ramp"] = ramp
+        vout = cutout.compose(seg, info, seg_len, W, H, fc, extra, src)
+        if seg.get("end_fx") in ("vanish", "vanish_card"):   # EN1: silence for the vanish + its sounds
+            vd = stfx.vanish_len(seg); tv = seg_len
+            snd = [(seg.get("vanish_sound", "vanish_sand"), 0.0, 0.6)]
+            if seg["end_fx"] == "vanish_card":
+                cs = seg.get("card_sound", "card_ding")              # card_ding | card_swell | card_soft | card_pop | none
+                if cs != "none":
+                    snd.append((cs, stfx.CARD_T["pop"] - (0.35 if cs == "card_swell" else 0.0), 0.55))
+                snd.append(("tap", stfx.CARD_T["tap"], 0.5))
+            labs = []
+            for k, (nm, at, vol) in enumerate(snd):
+                wi = 1 + extra.count("-i"); extra += ["-i", str(config.BRAND / "sfx" / f"{nm}.wav")]
+                ms = int((tv + at) * 1000)
+                fc.append(f"[{wi}:a]aformat=sample_rates=48000:channel_layouts=stereo,volume={vol},adelay={ms}|{ms}[vs{k}]")
+                labs.append(f"[vs{k}]")
+            fc.append(f"{aout}apad=pad_dur={vd:.3f}[cpd];[cpd]{''.join(labs)}amix=inputs={len(labs) + 1}:duration=first:normalize=0[cam]")
+            aout = "[cam]"; seg_len += vd
     fr = seg.get("freeze")
     if fr:
         d = float(fr.get("dur", 1.0))
@@ -233,6 +254,18 @@ def _bubble_pngs(d, ring, color):
     return m, r
 
 
+def _divider(seg, top, bot, band, W, s, seg_len, fc, extra):
+    """Stack graphic + speaker halves with the divider: a yellow line, or ST3 living dots."""
+    if seg.get("divider") in stfx.DIVIDERS:
+        dv, h = stfx.divider_clip(seg["divider"], W, s, float(seg.get("_t0", 0)), seg_len, float(seg.get("_total", seg_len)))
+        idx = 1 + extra.count("-i"); extra += ["-i", str(dv)]
+        fc.append(f"{top}{bot}vstack=inputs=2[stk];[{idx}:v]format=rgba[dvd];[stk][dvd]overlay=0:{band - h // 2}:eof_action=pass[lay]")
+        return "[lay]"
+    line = max(2, int(6 * s))
+    fc.append(f"{top}{bot}vstack=inputs=2,drawbox=x=0:y={band - line // 2}:w={W}:h={line}:color=0xFFE500@1:t=fill[lay]")
+    return "[lay]"
+
+
 def _layout(seg, src, info, a, b, seg_len, W, H, fc, extra, preview):
     """Combine the speaker shot [sv] with a graphic clip: split screen or face bubble. Returns the new video label."""
     lay = seg["layout"]
@@ -255,9 +288,7 @@ def _layout(seg, src, info, a, b, seg_len, W, H, fc, extra, preview):
         y0 = int(min(max(fy * sh - band * 0.45, 0), sh - band))
         fc.append(f"[sv]fps={config.FPS},scale={sw}:{sh},crop={W}:{band}:{x0}:{y0},setsar=1[fb]")
         top, bot = ("[gfx]", "[fb]") if seg.get("graphic_pos", "top") == "top" else ("[fb]", "[gfx]")
-        line = max(2, int(6 * s))
-        fc.append(f"{top}{bot}vstack=inputs=2,drawbox=x=0:y={band - line // 2}:w={W}:h={line}:color=0xFFE500@1:t=fill[lay]")
-        return "[lay]"
+        return _divider(seg, top, bot, band, W, s, seg_len, fc, extra)
     if lay == "split":
         band = gH
         z = float(seg.get("face_zoom", 1.0))
@@ -265,9 +296,7 @@ def _layout(seg, src, info, a, b, seg_len, W, H, fc, extra, preview):
         y0 = int(min(max(fy * H - ch * 0.42, 0), H - ch))      # face a bit above the middle of its half
         fc.append(f"[sv]crop={cw}:{ch}:{(W - cw) // 2}:{y0},scale={W}:{band},setsar=1[fb]")
         top, bot = ("[gfx]", "[fb]") if seg.get("graphic_pos", "top") == "top" else ("[fb]", "[gfx]")
-        line = max(2, int(6 * s))
-        fc.append(f"{top}{bot}vstack=inputs=2,drawbox=x=0:y={band - line // 2}:w={W}:h={line}:color=0xFFE500@1:t=fill[lay]")
-        return "[lay]"
+        return _divider(seg, top, bot, band, W, s, seg_len, fc, extra)
     # pip: round face bubble over a full-screen graphic
     d = int(seg.get("pip_size", 360) * s) // 2 * 2
     ring = max(2, int(8 * s))
@@ -281,6 +310,14 @@ def _layout(seg, src, info, a, b, seg_len, W, H, fc, extra, preview):
     y = int(H - d - 470 * s) if pos[0] == "b" else int(300 * s)   # clear of Instagram's top/bottom UI
     fc.append(f"[sv]crop={side}:{side}:{(W - side) // 2}:{cy},scale={d}:{d},setsar=1,format=rgba[fsq];"
               f"[2:v]format=gray,scale={d}:{d}[msk];[fsq][msk]alphamerge[fbub];[3:v]format=rgba[ring]")
+    if seg.get("pip_progress"):     # ST2: the ring fills up with the whole video's progress
+        pr = max(ring, int(16 * s))
+        rv = stfx.ring_video(d, pr, float(seg.get("_t0", 0)), float(seg.get("_total", seg_len)), seg_len,
+                             seg.get("pip_ring_color", "#FFE500"))
+        ri = 1 + extra.count("-i"); extra += ["-i", str(rv)]
+        fc.append(f"[ring]trim=end_frame=1,nullsink;[{ri}:v]format=rgba[pring];"
+                  f"[gfx][pring]overlay={x - pr}:{y - pr}:eof_action=pass[g1];[g1][fbub]overlay={x}:{y}:shortest=1,format=yuv420p[lay]")
+        return "[lay]"
     fc.append(f"[gfx][ring]overlay={x - ring}:{y - ring}:shortest=1[g1];[g1][fbub]overlay={x}:{y}:shortest=1,format=yuv420p[lay]")
     return "[lay]"
 
@@ -318,9 +355,20 @@ def join(parts, transitions, out, preview=False):
     return out
 
 
+def _seg_len(seg):
+    a = float(seg.get("in", 0))
+    b = float(seg["out"]) if "out" in seg else util.video_info(_src(seg["src"]))["duration"]
+    ramp = seg.get("ramp") or [[a, b, float(seg.get("speed", 1.0))]]
+    van = stfx.vanish_len(seg) if seg.get("end_fx") in ("vanish", "vanish_card") and seg.get("layout") in cutout.LAYOUTS else 0
+    return sum((rb - ra) / sp for ra, rb, sp in ramp) + float((seg.get("freeze") or {}).get("dur", 0)) + van
+
+
 def render(segments, out, preview=False, project="misc"):
     work = util.tmpdir("segments", project)
     parts = []
+    lens = [_seg_len(sg) for sg in segments]
+    for i, seg in enumerate(segments):         # where each scene starts in the whole video (ST2 ring, ST3 dots)
+        seg["_t0"], seg["_total"] = sum(lens[:i]), sum(lens)
     for i, seg in enumerate(segments):
         p = work / f"seg{i:03d}.mov"
         render_segment(seg, p, preview)

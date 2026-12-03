@@ -1,0 +1,8 @@
+prefix=/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr
+libdir=${prefix}/lib
+includedir=${prefix}/include
+Name: zlib
+Description: macOS system zlib (shim for building pycairo)
+Version: 1.2.12
+Libs: -lz
+Cflags: -I${includedir}

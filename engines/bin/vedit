@@ -1,0 +1,4 @@
+#!/bin/zsh
+# vedit = the editing pipeline CLI. Runs with the isolated venv.
+HERE="${0:A:h}/../.."
+PYTHONPATH="$HERE/pipeline" exec "$HERE/engines/venv/bin/python" -m vedit "$@"

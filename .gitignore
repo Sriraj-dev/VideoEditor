@@ -1,0 +1,16 @@
+# big tools and media stay out of git
+engines/venv/
+engines/whisper.cpp/
+engines/models/
+engines/remotion/node_modules/
+engines/remotion/public/
+engines/TinyTeX/
+Raw Footage/
+Exports/
+Storyboards/*/img/
+*.mp4
+*.mov
+*.wav
+*.mp3
+__pycache__/
+.DS_Store

@@ -1,0 +1,1 @@
+Now@0.20 connect@0.34 five@0.67 computers@0.91 like@1.28 that,@1.52 and@1.75 any@2.04 one@2.05 of@2.20 them@2.31 can@2.53 send@2.69 data@2.91 to@3.16 any@3.28 other.@3.55 That's@4.30 it,@4.53 that's@4.73 a@4.94 network,@4.98 and@5.36 because@5.48 it's@5.84 all@6.00 in@6.17 one@6.33 place,@6.45 we@6.84 call@6.95 it@7.20 a@7.36 local@7.43 area@7.82 network,@8.13 a@8.82 LAN.@8.89

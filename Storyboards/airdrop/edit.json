@@ -1,0 +1,3389 @@
+{
+ "title": "AirDrop: Bluetooth to find, Wi-Fi to send",
+ "idea": "How AirDrop / Quick Share share big files with no internet",
+ "emphasis": [
+  "airdrop",
+  "bluetooth",
+  "router",
+  "wi-fi",
+  "internet"
+ ],
+ "spell": {
+  "wifi": "Wi-Fi",
+  "Mbps": "Mbps"
+ },
+ "style": "White thin stickmen + polish-kit Manim on the dotted dark background. No 3D. Phones keep the same left/right spots across all scenes.",
+ "scenes": [
+  {
+   "id": 1,
+   "src": "/Users/srirajdev/.cache/vedit-scratch/airdrop/talk2.mp4",
+   "in": 0,
+   "out": 16.0,
+   "layout": "split",
+   "graphic_pos": "top",
+   "face_zoom": 1.1,
+   "board": {
+    "what": "Hook: two stickmen sharing",
+    "cut": "Split: animation top, you bottom",
+    "text": "Word captions",
+    "effect": "[character-animator] White thin stickmen on the dotted dark background, left and right, each holding a phone. Dotted line between the phones, a glowing white dot travels across (data). Left stickman's bubble: \"How does AirDrop work?\" (2.0 s), it pops off, then \"1 GB in under a minute, with no internet?!\" (4.9 s). Right stickman answers with a bubble \"Is it Bluetooth?\" (11.4 s). On \"Before actually answering\" (13.2 s) both stickmen walk out; the phones stay.",
+    "sound": "Soft pop on each bubble",
+    "music": "Light techy music, low under the voice"
+   },
+   "graphic": "/Users/srirajdev/development/Content-Creation/VideoEditor/Storyboards/airdrop/gfx/s1.mp4",
+   "split_crop": "wide"
+  },
+  {
+   "id": 2,
+   "src": "/Users/srirajdev/.cache/vedit-scratch/airdrop/talk2.mp4",
+   "in": 16.0,
+   "out": 29.19,
+   "layout": "split",
+   "graphic_pos": "top",
+   "face_zoom": 1.1,
+   "board": {
+    "what": "Two phones, no internet, data cable",
+    "cut": "Split: animation top, you bottom",
+    "text": "Word captions",
+    "effect": "[manim] Only the two phones left, in the same spots. Small crossed-out cloud \"No internet\". On \"data cable\" (23.3 s) the dotted line goes away and a cable draws from the bottom of one phone to the bottom of the other; a dot zips along it. Label \"Data cable\".",
+    "sound": "Click when the cable plugs in",
+    "music": "Light techy music, low under the voice"
+   },
+   "graphic": "/Users/srirajdev/development/Content-Creation/VideoEditor/Storyboards/airdrop/gfx/s2.mp4",
+   "split_crop": "wide"
+  },
+  {
+   "id": 3,
+   "src": "/Users/srirajdev/.cache/vedit-scratch/airdrop/talk2.mp4",
+   "in": 29.19,
+   "out": 44.33,
+   "layout": "split",
+   "graphic_pos": "top",
+   "face_zoom": 1.1,
+   "board": {
+    "what": "Bluetooth, low power",
+    "cut": "Split: animation top, you bottom",
+    "text": "Word captions",
+    "effect": "[manim] On \"wireless\" (30.3 s) the cable is removed. A Bluetooth sign appears between the phones with a thin blue link. Above the phones, line icons pop in on your words: keyboard (41.1 s), mouse (41.8 s), speaker (42.2 s), label \"run for hours\". They all go away at the end of the sentence (44.3 s).",
+    "sound": "Pop per icon",
+    "music": "Light techy music, low under the voice"
+   },
+   "graphic": "/Users/srirajdev/development/Content-Creation/VideoEditor/Storyboards/airdrop/gfx/s3.mp4",
+   "split_crop": "wide"
+  },
+  {
+   "id": 4,
+   "src": "/Users/srirajdev/.cache/vedit-scratch/airdrop/talk2.mp4",
+   "in": 44.33,
+   "out": 55.86,
+   "layout": "split",
+   "graphic_pos": "top",
+   "face_zoom": 1.1,
+   "board": {
+    "what": "Why Bluetooth is slow",
+    "cut": "Split: animation top, you bottom",
+    "text": "Word captions",
+    "effect": "[manim] Small battery icon drains fast on \"consuming your battery\". Then a slow trickle of dots on the thin Bluetooth link, badge \"~2 Mbps\" (52.1 s) and timer \"1 GB ≈ 1 hour\" (53.7 s).",
+    "sound": "-",
+    "music": "Light techy music, low under the voice"
+   },
+   "graphic": "/Users/srirajdev/development/Content-Creation/VideoEditor/Storyboards/airdrop/gfx/s4.mp4",
+   "split_crop": "wide"
+  },
+  {
+   "id": 5,
+   "src": "/Users/srirajdev/.cache/vedit-scratch/airdrop/talk2.mp4",
+   "in": 55.86,
+   "out": 74.32,
+   "layout": "split",
+   "graphic_pos": "top",
+   "face_zoom": 1.1,
+   "board": {
+    "what": "Router: a small LAN",
+    "cut": "Split: animation top, you bottom",
+    "text": "Word captions",
+    "effect": "[manim] Bluetooth link fades. On \"The router\" (60.0 s) a small router pops up above the phones, making a triangle (router at the top). Wi-Fi links draw router → each phone. Dashed box \"Local Area Network\" (66.0 s). A glowing dot goes phone → router → phone a few times. Cloud far away stays crossed out (\"never goes to the internet\", 72.6 s).",
+    "sound": "Pop when the router appears",
+    "music": "Light techy music, low under the voice"
+   },
+   "graphic": "/Users/srirajdev/development/Content-Creation/VideoEditor/Storyboards/airdrop/gfx/s5.mp4",
+   "split_crop": "wide"
+  },
+  {
+   "id": 6,
+   "src": "/Users/srirajdev/.cache/vedit-scratch/airdrop/talk2.mp4",
+   "in": 74.32,
+   "out": 80.86,
+   "layout": "split",
+   "graphic_pos": "top",
+   "face_zoom": 1.1,
+   "board": {
+    "what": "AirDrop combines the two",
+    "cut": "Split: animation top, you bottom",
+    "text": "Word captions",
+    "effect": "[manim] On \"What is AirDrop doing?\" the router goes away. On \"combines these two technologies\" (78.2 s) a Bluetooth link comes up between the phones, then a Wi-Fi link appears next to it; labels \"Bluetooth\" + \"Wi-Fi\" and a small title \"AirDrop = both\".",
+    "sound": "-",
+    "music": "Light techy music, low under the voice"
+   },
+   "graphic": "/Users/srirajdev/development/Content-Creation/VideoEditor/Storyboards/airdrop/gfx/s6.mp4",
+   "split_crop": "wide"
+  },
+  {
+   "id": 7,
+   "src": "/Users/srirajdev/.cache/vedit-scratch/airdrop/talk2.mp4",
+   "in": 80.86,
+   "out": 95.0,
+   "layout": "split",
+   "graphic_pos": "top",
+   "face_zoom": 1.1,
+   "board": {
+    "what": "Step 1: Bluetooth finds nearby devices",
+    "cut": "Split: animation top, you bottom",
+    "text": "Word captions",
+    "effect": "[manim] Wi-Fi link hides. Your phone sends soft blue Bluetooth rings; a couple of extra faint phones around light up as they're found (\"figure out what devices are around\", 85.2 / 89.9 s). Label \"Bluetooth = find\".",
+    "sound": "-",
+    "music": "Light techy music, low under the voice"
+   },
+   "graphic": "/Users/srirajdev/development/Content-Creation/VideoEditor/Storyboards/airdrop/gfx/s7.mp4",
+   "split_crop": "wide"
+  },
+  {
+   "id": 8,
+   "src": "/Users/srirajdev/.cache/vedit-scratch/airdrop/talk2.mp4",
+   "in": 95.0,
+   "out": 118.58,
+   "layout": "split",
+   "graphic_pos": "top",
+   "face_zoom": 1.1,
+   "board": {
+    "what": "Step 2: direct Wi-Fi channel, much faster",
+    "cut": "Split: animation top, you bottom",
+    "text": "Word captions",
+    "effect": "[manim] On \"accept\" (95.0 s) both phones show a green tick. On \"special Wi-Fi Direct mode\" (98.8 s) both phones glow green and a wide glowing Wi-Fi channel grows between them, label \"Direct Wi-Fi link\". On \"not over the Bluetooth\" (103.2 s) the thin Bluetooth link fades. Then lots of fast packets flow; on \"much more faster\" (116 s) a small compare: thin Bluetooth trickle vs wide Wi-Fi flood.",
+    "sound": "Whoosh on the fast packets",
+    "music": "Light techy music, low under the voice"
+   },
+   "graphic": "/Users/srirajdev/development/Content-Creation/VideoEditor/Storyboards/airdrop/gfx/s8.mp4",
+   "split_crop": "wide"
+  },
+  {
+   "id": 9,
+   "src": "/Users/srirajdev/.cache/vedit-scratch/airdrop/talk2.mp4",
+   "in": 118.58,
+   "out": 123.28,
+   "layout": "split",
+   "graphic_pos": "top",
+   "face_zoom": 1.1,
+   "board": {
+    "what": "Ending",
+    "cut": "Split: animation top, you bottom",
+    "text": "Word captions",
+    "effect": "[manim] Summary card \"Bluetooth → find · Wi-Fi → send\" on \"combines both these technologies\"; your face stays below. Ends on \"that's it\".",
+    "sound": "-",
+    "music": "Light techy music, low under the voice"
+   },
+   "graphic": "/Users/srirajdev/development/Content-Creation/VideoEditor/Storyboards/airdrop/gfx/s9.mp4",
+   "split_crop": "wide"
+  }
+ ],
+ "words": [
+  {
+   "start": 0.01,
+   "end": 0.3,
+   "word": "Khi",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 1
+  },
+  {
+   "start": 0.3,
+   "end": 0.66,
+   "word": "kabhi",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 1
+  },
+  {
+   "start": 0.66,
+   "end": 1.05,
+   "word": "aapne",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 1
+  },
+  {
+   "start": 1.05,
+   "end": 1.46,
+   "word": "socha",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 1
+  },
+  {
+   "start": 1.46,
+   "end": 2.0,
+   "word": "hai?",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 1
+  },
+  {
+   "start": 2.0,
+   "end": 2.2,
+   "word": "How",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 1
+  },
+  {
+   "start": 2.2,
+   "end": 2.7,
+   "word": "AirDrop",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 1
+  },
+  {
+   "start": 2.7,
+   "end": 3.06,
+   "word": "works",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 1
+  },
+  {
+   "start": 3.06,
+   "end": 3.19,
+   "word": "or",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 1
+  },
+  {
+   "start": 3.19,
+   "end": 3.4,
+   "word": "how",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 1
+  },
+  {
+   "start": 3.4,
+   "end": 3.75,
+   "word": "Quick",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 1
+  },
+  {
+   "start": 3.75,
+   "end": 4.1,
+   "word": "Share",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 1
+  },
+  {
+   "start": 4.1,
+   "end": 4.85,
+   "word": "works?",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 1
+  },
+  {
+   "start": 4.85,
+   "end": 5.0,
+   "word": "And",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 1
+  },
+  {
+   "start": 5.0,
+   "end": 5.52,
+   "word": "how",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 1
+  },
+  {
+   "start": 5.52,
+   "end": 6.0,
+   "word": "are",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 1
+  },
+  {
+   "start": 6.0,
+   "end": 6.4,
+   "word": "these",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 1
+  },
+  {
+   "start": 6.4,
+   "end": 7.12,
+   "word": "technologies",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 1
+  },
+  {
+   "start": 7.12,
+   "end": 7.25,
+   "word": "able",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 1
+  },
+  {
+   "start": 7.25,
+   "end": 7.35,
+   "word": "to",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 1
+  },
+  {
+   "start": 7.35,
+   "end": 7.61,
+   "word": "share",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 1
+  },
+  {
+   "start": 7.61,
+   "end": 8.1,
+   "word": "gigabytes",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 1
+  },
+  {
+   "start": 8.1,
+   "end": 8.26,
+   "word": "of",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 1
+  },
+  {
+   "start": 8.26,
+   "end": 8.45,
+   "word": "files",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 1
+  },
+  {
+   "start": 8.45,
+   "end": 8.93,
+   "word": "within",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 1
+  },
+  {
+   "start": 8.93,
+   "end": 9.03,
+   "word": "under",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 1
+  },
+  {
+   "start": 9.03,
+   "end": 9.08,
+   "word": "a",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 1
+  },
+  {
+   "start": 9.08,
+   "end": 9.53,
+   "word": "minute,",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 1
+  },
+  {
+   "start": 9.53,
+   "end": 9.71,
+   "word": "that",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 1
+  },
+  {
+   "start": 9.71,
+   "end": 9.87,
+   "word": "too",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 1
+  },
+  {
+   "start": 9.87,
+   "end": 10.3,
+   "word": "without",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 1
+  },
+  {
+   "start": 10.3,
+   "end": 10.44,
+   "word": "any",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 1
+  },
+  {
+   "start": 10.44,
+   "end": 11.44,
+   "word": "internet?",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 1
+  },
+  {
+   "start": 11.44,
+   "end": 11.58,
+   "word": "And",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 1
+  },
+  {
+   "start": 11.58,
+   "end": 11.73,
+   "word": "are",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 1
+  },
+  {
+   "start": 11.73,
+   "end": 11.91,
+   "word": "they",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 1
+  },
+  {
+   "start": 11.91,
+   "end": 12.3,
+   "word": "using",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 1
+  },
+  {
+   "start": 12.3,
+   "end": 12.58,
+   "word": "Bluetooth",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 1
+  },
+  {
+   "start": 12.58,
+   "end": 13.24,
+   "word": "internally?",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 1
+  },
+  {
+   "start": 13.24,
+   "end": 13.66,
+   "word": "Before",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 1
+  },
+  {
+   "start": 13.66,
+   "end": 14.25,
+   "word": "actually",
+   "filler": false,
+   "soft_filler": true,
+   "scene": 1
+  },
+  {
+   "start": 14.25,
+   "end": 14.8,
+   "word": "answering",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 1
+  },
+  {
+   "start": 14.8,
+   "end": 15.29,
+   "word": "these",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 1
+  },
+  {
+   "start": 15.29,
+   "end": 15.94,
+   "word": "questions,",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 1
+  },
+  {
+   "start": 15.94,
+   "end": 16.05,
+   "word": "if",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 1
+  },
+  {
+   "start": 0.05000000000000071,
+   "end": 0.23999999999999844,
+   "word": "you",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 2
+  },
+  {
+   "start": 0.23999999999999844,
+   "end": 0.39000000000000057,
+   "word": "can",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 2
+  },
+  {
+   "start": 0.39000000000000057,
+   "end": 0.6700000000000017,
+   "word": "think",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 2
+  },
+  {
+   "start": 0.6700000000000017,
+   "end": 0.9499999999999993,
+   "word": "about",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 2
+  },
+  {
+   "start": 0.9499999999999993,
+   "end": 1.120000000000001,
+   "word": "how",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 2
+  },
+  {
+   "start": 1.120000000000001,
+   "end": 1.2899999999999991,
+   "word": "two",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 2
+  },
+  {
+   "start": 1.2899999999999991,
+   "end": 1.8000000000000007,
+   "word": "isolated",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 2
+  },
+  {
+   "start": 1.8000000000000007,
+   "end": 2.129999999999999,
+   "word": "devices",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 2
+  },
+  {
+   "start": 2.129999999999999,
+   "end": 2.469999999999999,
+   "word": "can",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 2
+  },
+  {
+   "start": 2.469999999999999,
+   "end": 2.75,
+   "word": "actually",
+   "filler": false,
+   "soft_filler": true,
+   "scene": 2
+  },
+  {
+   "start": 2.75,
+   "end": 3.370000000000001,
+   "word": "communicate",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 2
+  },
+  {
+   "start": 3.370000000000001,
+   "end": 3.59,
+   "word": "with",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 2
+  },
+  {
+   "start": 3.59,
+   "end": 3.8099999999999987,
+   "word": "each",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 2
+  },
+  {
+   "start": 3.8099999999999987,
+   "end": 4.149999999999999,
+   "word": "other",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 2
+  },
+  {
+   "start": 4.149999999999999,
+   "end": 4.440000000000001,
+   "word": "without",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 2
+  },
+  {
+   "start": 4.440000000000001,
+   "end": 5.100000000000001,
+   "word": "internet,",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 2
+  },
+  {
+   "start": 5.100000000000001,
+   "end": 5.219999999999999,
+   "word": "the",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 2
+  },
+  {
+   "start": 5.120000000000001,
+   "end": 5.420000000000002,
+   "word": "The",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 2
+  },
+  {
+   "start": 5.420000000000002,
+   "end": 5.77,
+   "word": "first",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 2
+  },
+  {
+   "start": 5.77,
+   "end": 5.890000000000001,
+   "word": "thing",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 2
+  },
+  {
+   "start": 5.890000000000001,
+   "end": 6.129999999999999,
+   "word": "that",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 2
+  },
+  {
+   "start": 6.129999999999999,
+   "end": 6.43,
+   "word": "comes",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 2
+  },
+  {
+   "start": 6.43,
+   "end": 6.550000000000001,
+   "word": "to",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 2
+  },
+  {
+   "start": 6.550000000000001,
+   "end": 6.969999999999999,
+   "word": "your",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 2
+  },
+  {
+   "start": 6.969999999999999,
+   "end": 7.030000000000001,
+   "word": "head",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 2
+  },
+  {
+   "start": 7.030000000000001,
+   "end": 7.149999999999999,
+   "word": "is",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 2
+  },
+  {
+   "start": 7.149999999999999,
+   "end": 7.329999999999998,
+   "word": "the",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 2
+  },
+  {
+   "start": 7.329999999999998,
+   "end": 7.640000000000001,
+   "word": "data",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 2
+  },
+  {
+   "start": 7.640000000000001,
+   "end": 8.030000000000001,
+   "word": "cable.",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 2
+  },
+  {
+   "start": 8.030000000000001,
+   "end": 8.149999999999999,
+   "word": "So",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 2
+  },
+  {
+   "start": 8.149999999999999,
+   "end": 8.420000000000002,
+   "word": "just",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 2
+  },
+  {
+   "start": 8.420000000000002,
+   "end": 8.829999999999998,
+   "word": "connect",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 2
+  },
+  {
+   "start": 8.829999999999998,
+   "end": 9.14,
+   "word": "these",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 2
+  },
+  {
+   "start": 9.14,
+   "end": 9.32,
+   "word": "two",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 2
+  },
+  {
+   "start": 9.32,
+   "end": 9.89,
+   "word": "devices",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 2
+  },
+  {
+   "start": 9.89,
+   "end": 10.0,
+   "word": "with",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 2
+  },
+  {
+   "start": 10.0,
+   "end": 10.18,
+   "word": "the",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 2
+  },
+  {
+   "start": 10.18,
+   "end": 10.559999999999999,
+   "word": "data",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 2
+  },
+  {
+   "start": 10.559999999999999,
+   "end": 10.79,
+   "word": "cable",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 2
+  },
+  {
+   "start": 10.79,
+   "end": 10.920000000000002,
+   "word": "and",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 2
+  },
+  {
+   "start": 10.920000000000002,
+   "end": 11.05,
+   "word": "you",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 2
+  },
+  {
+   "start": 11.05,
+   "end": 11.21,
+   "word": "can",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 2
+  },
+  {
+   "start": 11.21,
+   "end": 11.399999999999999,
+   "word": "share",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 2
+  },
+  {
+   "start": 11.399999999999999,
+   "end": 11.79,
+   "word": "whatever",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 2
+  },
+  {
+   "start": 11.79,
+   "end": 12.190000000000001,
+   "word": "information",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 2
+  },
+  {
+   "start": 12.190000000000001,
+   "end": 12.530000000000001,
+   "word": "you",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 2
+  },
+  {
+   "start": 12.530000000000001,
+   "end": 13.190000000000001,
+   "word": "want.",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 2
+  },
+  {
+   "start": 0.0,
+   "end": 0.129999999999999,
+   "word": "But",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 3
+  },
+  {
+   "start": 0.129999999999999,
+   "end": 0.29999999999999716,
+   "word": "we",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 3
+  },
+  {
+   "start": 0.29999999999999716,
+   "end": 0.6600000000000001,
+   "word": "actually",
+   "filler": false,
+   "soft_filler": true,
+   "scene": 3
+  },
+  {
+   "start": 0.6600000000000001,
+   "end": 0.7199999999999989,
+   "word": "want",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 3
+  },
+  {
+   "start": 0.7199999999999989,
+   "end": 1.1099999999999994,
+   "word": "something",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 3
+  },
+  {
+   "start": 1.1099999999999994,
+   "end": 1.5299999999999976,
+   "word": "wireless,",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 3
+  },
+  {
+   "start": 1.5299999999999976,
+   "end": 1.9199999999999982,
+   "word": "right?",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 3
+  },
+  {
+   "start": 1.9199999999999982,
+   "end": 2.0199999999999996,
+   "word": "So",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 3
+  },
+  {
+   "start": 2.0199999999999996,
+   "end": 2.3200000000000003,
+   "word": "that's",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 3
+  },
+  {
+   "start": 2.3200000000000003,
+   "end": 2.5799999999999983,
+   "word": "the",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 3
+  },
+  {
+   "start": 2.5799999999999983,
+   "end": 2.719999999999999,
+   "word": "first",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 3
+  },
+  {
+   "start": 2.719999999999999,
+   "end": 2.9699999999999953,
+   "word": "thing",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 3
+  },
+  {
+   "start": 2.9699999999999953,
+   "end": 3.0699999999999967,
+   "word": "is",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 3
+  },
+  {
+   "start": 3.0699999999999967,
+   "end": 3.2199999999999953,
+   "word": "the",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 3
+  },
+  {
+   "start": 3.2199999999999953,
+   "end": 3.879999999999999,
+   "word": "Bluetooth.",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 3
+  },
+  {
+   "start": 3.879999999999999,
+   "end": 4.179999999999996,
+   "word": "And",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 3
+  },
+  {
+   "start": 4.179999999999996,
+   "end": 4.23,
+   "word": "if",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 3
+  },
+  {
+   "start": 4.23,
+   "end": 4.539999999999996,
+   "word": "you",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 3
+  },
+  {
+   "start": 4.539999999999996,
+   "end": 4.650000000000002,
+   "word": "can",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 3
+  },
+  {
+   "start": 4.650000000000002,
+   "end": 4.9999999999999964,
+   "word": "share",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 3
+  },
+  {
+   "start": 4.9999999999999964,
+   "end": 5.209999999999997,
+   "word": "the",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 3
+  },
+  {
+   "start": 5.209999999999997,
+   "end": 5.989999999999998,
+   "word": "information",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 3
+  },
+  {
+   "start": 5.989999999999998,
+   "end": 6.41,
+   "word": "using",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 3
+  },
+  {
+   "start": 6.41,
+   "end": 7.120000000000001,
+   "word": "Bluetooth,",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 3
+  },
+  {
+   "start": 7.120000000000001,
+   "end": 7.330000000000002,
+   "word": "but",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 3
+  },
+  {
+   "start": 7.330000000000002,
+   "end": 7.969999999999995,
+   "word": "Bluetooth",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 3
+  },
+  {
+   "start": 7.969999999999995,
+   "end": 8.09,
+   "word": "is",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 3
+  },
+  {
+   "start": 8.09,
+   "end": 8.73,
+   "word": "designed",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 3
+  },
+  {
+   "start": 8.73,
+   "end": 8.809999999999999,
+   "word": "to",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 3
+  },
+  {
+   "start": 8.809999999999999,
+   "end": 9.080000000000002,
+   "word": "run",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 3
+  },
+  {
+   "start": 9.080000000000002,
+   "end": 9.2,
+   "word": "in",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 3
+  },
+  {
+   "start": 9.2,
+   "end": 9.389999999999997,
+   "word": "low",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 3
+  },
+  {
+   "start": 9.389999999999997,
+   "end": 9.8,
+   "word": "power",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 3
+  },
+  {
+   "start": 9.8,
+   "end": 9.929999999999996,
+   "word": "mode",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 3
+  },
+  {
+   "start": 9.929999999999996,
+   "end": 10.370000000000001,
+   "word": "because",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 3
+  },
+  {
+   "start": 10.370000000000001,
+   "end": 10.539999999999996,
+   "word": "you",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 3
+  },
+  {
+   "start": 10.539999999999996,
+   "end": 10.940000000000001,
+   "word": "know",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 3
+  },
+  {
+   "start": 10.940000000000001,
+   "end": 10.959999999999997,
+   "word": "all",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 3
+  },
+  {
+   "start": 10.959999999999997,
+   "end": 11.27,
+   "word": "these",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 3
+  },
+  {
+   "start": 11.27,
+   "end": 11.7,
+   "word": "devices",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 3
+  },
+  {
+   "start": 11.7,
+   "end": 11.940000000000001,
+   "word": "like",
+   "filler": false,
+   "soft_filler": true,
+   "scene": 3
+  },
+  {
+   "start": 11.940000000000001,
+   "end": 12.620000000000001,
+   "word": "keyboards,",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 3
+  },
+  {
+   "start": 12.620000000000001,
+   "end": 13.05,
+   "word": "mouse,",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 3
+  },
+  {
+   "start": 12.999999999999996,
+   "end": 13.809999999999999,
+   "word": "speakers,",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 3
+  },
+  {
+   "start": 13.809999999999999,
+   "end": 14.059999999999999,
+   "word": "etc",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 3
+  },
+  {
+   "start": 14.059999999999999,
+   "end": 14.309999999999999,
+   "word": "run",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 3
+  },
+  {
+   "start": 14.309999999999999,
+   "end": 14.559999999999999,
+   "word": "for",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 3
+  },
+  {
+   "start": 14.559999999999999,
+   "end": 15.139999999999997,
+   "word": "hours.",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 3
+  },
+  {
+   "start": 0.0,
+   "end": 0.09000000000000341,
+   "word": "So",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 4
+  },
+  {
+   "start": 0.09000000000000341,
+   "end": 0.38000000000000256,
+   "word": "if",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 4
+  },
+  {
+   "start": 0.38000000000000256,
+   "end": 0.6499999999999986,
+   "word": "Bluetooth",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 4
+  },
+  {
+   "start": 0.6499999999999986,
+   "end": 0.9600000000000009,
+   "word": "starts",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 4
+  },
+  {
+   "start": 0.9600000000000009,
+   "end": 1.3999999999999986,
+   "word": "consuming",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 4
+  },
+  {
+   "start": 1.3999999999999986,
+   "end": 1.6099999999999994,
+   "word": "your",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 4
+  },
+  {
+   "start": 1.6099999999999994,
+   "end": 2.1200000000000045,
+   "word": "battery,",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 4
+  },
+  {
+   "start": 2.1200000000000045,
+   "end": 2.690000000000005,
+   "word": "then",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 4
+  },
+  {
+   "start": 2.690000000000005,
+   "end": 2.719999999999999,
+   "word": "your",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 4
+  },
+  {
+   "start": 2.719999999999999,
+   "end": 3.0500000000000043,
+   "word": "device",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 4
+  },
+  {
+   "start": 3.770000000000003,
+   "end": 3.780000000000001,
+   "word": "gets",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 4
+  },
+  {
+   "start": 3.780000000000001,
+   "end": 3.940000000000005,
+   "word": "discharged",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 4
+  },
+  {
+   "start": 3.940000000000005,
+   "end": 4.190000000000005,
+   "word": "very",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 4
+  },
+  {
+   "start": 4.190000000000005,
+   "end": 4.829999999999998,
+   "word": "quickly.",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 4
+  },
+  {
+   "start": 4.829999999999998,
+   "end": 4.950000000000003,
+   "word": "So",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 4
+  },
+  {
+   "start": 4.950000000000003,
+   "end": 5.010000000000005,
+   "word": "I",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 4
+  },
+  {
+   "start": 5.010000000000005,
+   "end": 5.329999999999998,
+   "word": "think",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 4
+  },
+  {
+   "start": 5.329999999999998,
+   "end": 5.630000000000003,
+   "word": "the",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 4
+  },
+  {
+   "start": 5.630000000000003,
+   "end": 5.969999999999999,
+   "word": "maximum",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 4
+  },
+  {
+   "start": 5.969999999999999,
+   "end": 6.300000000000004,
+   "word": "speed",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 4
+  },
+  {
+   "start": 6.300000000000004,
+   "end": 6.410000000000004,
+   "word": "of",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 4
+  },
+  {
+   "start": 6.410000000000004,
+   "end": 6.469999999999999,
+   "word": "a",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 4
+  },
+  {
+   "start": 6.469999999999999,
+   "end": 7.130000000000003,
+   "word": "Bluetooth",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 4
+  },
+  {
+   "start": 7.130000000000003,
+   "end": 7.210000000000001,
+   "word": "is",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 4
+  },
+  {
+   "start": 7.210000000000001,
+   "end": 7.530000000000001,
+   "word": "around",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 4
+  },
+  {
+   "start": 7.530000000000001,
+   "end": 7.770000000000003,
+   "word": "two",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 4
+  },
+  {
+   "start": 7.770000000000003,
+   "end": 8.25,
+   "word": "Mbps,",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 4
+  },
+  {
+   "start": 8.25,
+   "end": 8.57,
+   "word": "which",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 4
+  },
+  {
+   "start": 8.57,
+   "end": 8.969999999999999,
+   "word": "takes",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 4
+  },
+  {
+   "start": 8.969999999999999,
+   "end": 9.270000000000003,
+   "word": "almost",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 4
+  },
+  {
+   "start": 9.270000000000003,
+   "end": 9.39,
+   "word": "an",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 4
+  },
+  {
+   "start": 9.39,
+   "end": 9.649999999999999,
+   "word": "hour",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 4
+  },
+  {
+   "start": 9.649999999999999,
+   "end": 9.760000000000005,
+   "word": "to",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 4
+  },
+  {
+   "start": 9.760000000000005,
+   "end": 10.11,
+   "word": "share",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 4
+  },
+  {
+   "start": 10.11,
+   "end": 10.270000000000003,
+   "word": "the",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 4
+  },
+  {
+   "start": 10.270000000000003,
+   "end": 10.840000000000003,
+   "word": "gigabytes",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 4
+  },
+  {
+   "start": 10.840000000000003,
+   "end": 10.96,
+   "word": "of",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 4
+  },
+  {
+   "start": 10.96,
+   "end": 11.530000000000001,
+   "word": "files.",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 4
+  },
+  {
+   "start": 0.0,
+   "end": 0.35999999999999943,
+   "word": "What",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 5
+  },
+  {
+   "start": 0.35999999999999943,
+   "end": 0.6300000000000026,
+   "word": "are",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 5
+  },
+  {
+   "start": 0.6300000000000026,
+   "end": 0.8999999999999986,
+   "word": "the",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 5
+  },
+  {
+   "start": 0.8999999999999986,
+   "end": 1.5700000000000003,
+   "word": "other",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 5
+  },
+  {
+   "start": 1.5700000000000003,
+   "end": 1.759999999999998,
+   "word": "ways",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 5
+  },
+  {
+   "start": 1.759999999999998,
+   "end": 1.9200000000000017,
+   "word": "in",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 5
+  },
+  {
+   "start": 1.9200000000000017,
+   "end": 2.1600000000000037,
+   "word": "which",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 5
+  },
+  {
+   "start": 2.1600000000000037,
+   "end": 2.3200000000000003,
+   "word": "these",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 5
+  },
+  {
+   "start": 2.3200000000000003,
+   "end": 2.6300000000000026,
+   "word": "two",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 5
+  },
+  {
+   "start": 2.6300000000000026,
+   "end": 2.980000000000004,
+   "word": "devices",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 5
+  },
+  {
+   "start": 2.980000000000004,
+   "end": 3.1000000000000014,
+   "word": "can",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 5
+  },
+  {
+   "start": 3.1000000000000014,
+   "end": 3.950000000000003,
+   "word": "communicate?",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 5
+  },
+  {
+   "start": 3.950000000000003,
+   "end": 4.18,
+   "word": "The",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 5
+  },
+  {
+   "start": 4.18,
+   "end": 4.789999999999999,
+   "word": "router.",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 5
+  },
+  {
+   "start": 4.789999999999999,
+   "end": 4.850000000000001,
+   "word": "So",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 5
+  },
+  {
+   "start": 4.850000000000001,
+   "end": 5.030000000000001,
+   "word": "just",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 5
+  },
+  {
+   "start": 5.030000000000001,
+   "end": 5.450000000000003,
+   "word": "connect",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 5
+  },
+  {
+   "start": 5.450000000000003,
+   "end": 5.75,
+   "word": "these",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 5
+  },
+  {
+   "start": 5.75,
+   "end": 5.93,
+   "word": "two",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 5
+  },
+  {
+   "start": 5.93,
+   "end": 6.350000000000001,
+   "word": "devices",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 5
+  },
+  {
+   "start": 6.350000000000001,
+   "end": 6.560000000000002,
+   "word": "to",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 5
+  },
+  {
+   "start": 6.560000000000002,
+   "end": 6.649999999999999,
+   "word": "a",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 5
+  },
+  {
+   "start": 6.649999999999999,
+   "end": 7.600000000000001,
+   "word": "particular",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 5
+  },
+  {
+   "start": 7.600000000000001,
+   "end": 7.920000000000002,
+   "word": "Wi-Fi",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 5
+  },
+  {
+   "start": 7.920000000000002,
+   "end": 8.579999999999998,
+   "word": "router",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 5
+  },
+  {
+   "start": 8.579999999999998,
+   "end": 8.64,
+   "word": "and",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 5
+  },
+  {
+   "start": 8.64,
+   "end": 8.790000000000006,
+   "word": "it",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 5
+  },
+  {
+   "start": 8.790000000000006,
+   "end": 9.260000000000005,
+   "word": "itself",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 5
+  },
+  {
+   "start": 9.260000000000005,
+   "end": 9.650000000000006,
+   "word": "forms",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 5
+  },
+  {
+   "start": 9.650000000000006,
+   "end": 9.780000000000001,
+   "word": "a",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 5
+  },
+  {
+   "start": 9.780000000000001,
+   "end": 10.120000000000005,
+   "word": "small",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 5
+  },
+  {
+   "start": 10.120000000000005,
+   "end": 10.510000000000005,
+   "word": "local",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 5
+  },
+  {
+   "start": 10.510000000000005,
+   "end": 10.829999999999998,
+   "word": "area",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 5
+  },
+  {
+   "start": 10.829999999999998,
+   "end": 11.379999999999995,
+   "word": "network",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 5
+  },
+  {
+   "start": 11.379999999999995,
+   "end": 11.620000000000005,
+   "word": "and",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 5
+  },
+  {
+   "start": 11.620000000000005,
+   "end": 11.86,
+   "word": "all",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 5
+  },
+  {
+   "start": 11.86,
+   "end": 12.099999999999994,
+   "word": "the",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 5
+  },
+  {
+   "start": 11.909999999999997,
+   "end": 12.209999999999994,
+   "word": "And",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 5
+  },
+  {
+   "start": 12.209999999999994,
+   "end": 12.260000000000005,
+   "word": "all",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 5
+  },
+  {
+   "start": 12.260000000000005,
+   "end": 12.620000000000005,
+   "word": "the",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 5
+  },
+  {
+   "start": 12.620000000000005,
+   "end": 12.870000000000005,
+   "word": "devices",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 5
+  },
+  {
+   "start": 12.870000000000005,
+   "end": 12.980000000000004,
+   "word": "in",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 5
+  },
+  {
+   "start": 12.980000000000004,
+   "end": 13.189999999999998,
+   "word": "the",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 5
+  },
+  {
+   "start": 13.189999999999998,
+   "end": 13.760000000000005,
+   "word": "network",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 5
+  },
+  {
+   "start": 13.760000000000005,
+   "end": 13.780000000000001,
+   "word": "can",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 5
+  },
+  {
+   "start": 13.780000000000001,
+   "end": 14.129999999999995,
+   "word": "share",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 5
+  },
+  {
+   "start": 14.129999999999995,
+   "end": 14.430000000000007,
+   "word": "the",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 5
+  },
+  {
+   "start": 14.430000000000007,
+   "end": 14.900000000000006,
+   "word": "information",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 5
+  },
+  {
+   "start": 14.900000000000006,
+   "end": 15.079999999999998,
+   "word": "with",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 5
+  },
+  {
+   "start": 15.079999999999998,
+   "end": 15.260000000000005,
+   "word": "each",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 5
+  },
+  {
+   "start": 15.260000000000005,
+   "end": 15.5,
+   "word": "other",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 5
+  },
+  {
+   "start": 15.5,
+   "end": 15.900000000000006,
+   "word": "without",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 5
+  },
+  {
+   "start": 15.900000000000006,
+   "end": 16.129999999999995,
+   "word": "ever",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 5
+  },
+  {
+   "start": 16.129999999999995,
+   "end": 16.290000000000006,
+   "word": "going",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 5
+  },
+  {
+   "start": 16.290000000000006,
+   "end": 16.459999999999994,
+   "word": "to",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 5
+  },
+  {
+   "start": 16.459999999999994,
+   "end": 16.75,
+   "word": "the",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 5
+  },
+  {
+   "start": 16.75,
+   "end": 16.900000000000006,
+   "word": "internet",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 5
+  },
+  {
+   "start": 16.900000000000006,
+   "end": 17.17,
+   "word": "that",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 5
+  },
+  {
+   "start": 17.17,
+   "end": 17.320000000000007,
+   "word": "to",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 5
+  },
+  {
+   "start": 17.320000000000007,
+   "end": 17.570000000000007,
+   "word": "just",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 5
+  },
+  {
+   "start": 17.570000000000007,
+   "end": 17.769999999999996,
+   "word": "via",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 5
+  },
+  {
+   "start": 17.769999999999996,
+   "end": 17.97,
+   "word": "the",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 5
+  },
+  {
+   "start": 17.97,
+   "end": 18.459999999999994,
+   "word": "router.",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 5
+  },
+  {
+   "start": 0.0,
+   "end": 0.30000000000001137,
+   "word": "So,",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 6
+  },
+  {
+   "start": 0.30000000000001137,
+   "end": 0.7200000000000131,
+   "word": "what",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 6
+  },
+  {
+   "start": 0.7200000000000131,
+   "end": 1.1300000000000097,
+   "word": "exactly",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 6
+  },
+  {
+   "start": 1.1300000000000097,
+   "end": 1.2900000000000063,
+   "word": "is",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 6
+  },
+  {
+   "start": 1.2900000000000063,
+   "end": 1.5800000000000125,
+   "word": "this",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 6
+  },
+  {
+   "start": 1.5800000000000125,
+   "end": 2.1000000000000085,
+   "word": "AirDrop",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 6
+  },
+  {
+   "start": 2.1000000000000085,
+   "end": 2.760000000000005,
+   "word": "doing?",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 6
+  },
+  {
+   "start": 2.760000000000005,
+   "end": 3.200000000000003,
+   "word": "AirDrop",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 6
+  },
+  {
+   "start": 3.200000000000003,
+   "end": 3.8900000000000006,
+   "word": "technically",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 6
+  },
+  {
+   "start": 3.8900000000000006,
+   "end": 4.360000000000014,
+   "word": "combines",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 6
+  },
+  {
+   "start": 4.360000000000014,
+   "end": 4.8500000000000085,
+   "word": "these",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 6
+  },
+  {
+   "start": 4.8500000000000085,
+   "end": 4.890000000000001,
+   "word": "two",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 6
+  },
+  {
+   "start": 4.890000000000001,
+   "end": 5.680000000000007,
+   "word": "technologies",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 6
+  },
+  {
+   "start": 5.680000000000007,
+   "end": 5.790000000000006,
+   "word": "to",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 6
+  },
+  {
+   "start": 5.790000000000006,
+   "end": 6.010000000000005,
+   "word": "make",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 6
+  },
+  {
+   "start": 6.010000000000005,
+   "end": 6.1200000000000045,
+   "word": "it",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 6
+  },
+  {
+   "start": 6.1200000000000045,
+   "end": 6.540000000000006,
+   "word": "work.",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 6
+  },
+  {
+   "start": 0.0,
+   "end": 0.12999999999999545,
+   "word": "So",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 7
+  },
+  {
+   "start": 0.12999999999999545,
+   "end": 0.7199999999999989,
+   "word": "these,",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 7
+  },
+  {
+   "start": 0.7199999999999989,
+   "end": 0.8700000000000045,
+   "word": "when",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 7
+  },
+  {
+   "start": 0.8700000000000045,
+   "end": 1.0,
+   "word": "we",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 7
+  },
+  {
+   "start": 1.0,
+   "end": 1.2900000000000063,
+   "word": "have",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 7
+  },
+  {
+   "start": 1.2900000000000063,
+   "end": 1.4699999999999989,
+   "word": "two",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 7
+  },
+  {
+   "start": 1.4699999999999989,
+   "end": 2.019999999999996,
+   "word": "isolated",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 7
+  },
+  {
+   "start": 2.019999999999996,
+   "end": 2.700000000000003,
+   "word": "devices,",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 7
+  },
+  {
+   "start": 2.700000000000003,
+   "end": 2.8799999999999955,
+   "word": "we",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 7
+  },
+  {
+   "start": 2.8799999999999955,
+   "end": 3.2099999999999937,
+   "word": "need",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 7
+  },
+  {
+   "start": 3.2099999999999937,
+   "end": 3.2900000000000063,
+   "word": "a",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 7
+  },
+  {
+   "start": 3.2900000000000063,
+   "end": 3.5400000000000063,
+   "word": "way",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 7
+  },
+  {
+   "start": 3.5400000000000063,
+   "end": 3.7099999999999937,
+   "word": "to",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 7
+  },
+  {
+   "start": 3.7099999999999937,
+   "end": 4.359999999999999,
+   "word": "actually",
+   "filler": false,
+   "soft_filler": true,
+   "scene": 7
+  },
+  {
+   "start": 4.359999999999999,
+   "end": 4.900000000000006,
+   "word": "figure",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 7
+  },
+  {
+   "start": 4.900000000000006,
+   "end": 5.200000000000003,
+   "word": "out",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 7
+  },
+  {
+   "start": 5.200000000000003,
+   "end": 5.400000000000006,
+   "word": "what",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 7
+  },
+  {
+   "start": 5.400000000000006,
+   "end": 5.530000000000001,
+   "word": "are",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 7
+  },
+  {
+   "start": 5.530000000000001,
+   "end": 5.670000000000002,
+   "word": "the",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 7
+  },
+  {
+   "start": 5.670000000000002,
+   "end": 5.909999999999997,
+   "word": "other",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 7
+  },
+  {
+   "start": 5.909999999999997,
+   "end": 6.239999999999995,
+   "word": "devices",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 7
+  },
+  {
+   "start": 6.239999999999995,
+   "end": 6.530000000000001,
+   "word": "around",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 7
+  },
+  {
+   "start": 6.530000000000001,
+   "end": 6.799999999999997,
+   "word": "it.",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 7
+  },
+  {
+   "start": 6.799999999999997,
+   "end": 6.939999999999998,
+   "word": "So",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 7
+  },
+  {
+   "start": 6.939999999999998,
+   "end": 7.519999999999996,
+   "word": "AirDrop",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 7
+  },
+  {
+   "start": 7.519999999999996,
+   "end": 7.709999999999994,
+   "word": "uses",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 7
+  },
+  {
+   "start": 7.709999999999994,
+   "end": 8.340000000000003,
+   "word": "Bluetooth",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 7
+  },
+  {
+   "start": 8.290000000000006,
+   "end": 8.420000000000002,
+   "word": "To",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 7
+  },
+  {
+   "start": 8.420000000000002,
+   "end": 9.0,
+   "word": "actually",
+   "filler": false,
+   "soft_filler": true,
+   "scene": 7
+  },
+  {
+   "start": 9.0,
+   "end": 9.409999999999997,
+   "word": "figure",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 7
+  },
+  {
+   "start": 9.409999999999997,
+   "end": 9.620000000000005,
+   "word": "out",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 7
+  },
+  {
+   "start": 9.620000000000005,
+   "end": 9.900000000000006,
+   "word": "what",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 7
+  },
+  {
+   "start": 9.900000000000006,
+   "end": 10.14,
+   "word": "are",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 7
+  },
+  {
+   "start": 10.14,
+   "end": 10.320000000000007,
+   "word": "the",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 7
+  },
+  {
+   "start": 10.320000000000007,
+   "end": 10.810000000000002,
+   "word": "other",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 7
+  },
+  {
+   "start": 10.810000000000002,
+   "end": 11.159999999999997,
+   "word": "devices",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 7
+  },
+  {
+   "start": 11.159999999999997,
+   "end": 11.650000000000006,
+   "word": "present",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 7
+  },
+  {
+   "start": 11.650000000000006,
+   "end": 12.090000000000003,
+   "word": "around",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 7
+  },
+  {
+   "start": 12.090000000000003,
+   "end": 12.450000000000003,
+   "word": "it,",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 7
+  },
+  {
+   "start": 12.450000000000003,
+   "end": 12.689999999999998,
+   "word": "and",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 7
+  },
+  {
+   "start": 12.689999999999998,
+   "end": 13.129999999999995,
+   "word": "once",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 7
+  },
+  {
+   "start": 13.129999999999995,
+   "end": 13.36,
+   "word": "these",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 7
+  },
+  {
+   "start": 13.36,
+   "end": 13.519999999999996,
+   "word": "two",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 7
+  },
+  {
+   "start": 13.519999999999996,
+   "end": 14.159999999999997,
+   "word": "devices",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 7
+  },
+  {
+   "start": 0.01999999999999602,
+   "end": 0.4099999999999966,
+   "word": "accept",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 8
+  },
+  {
+   "start": 0.4099999999999966,
+   "end": 0.6800000000000068,
+   "word": "to",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 8
+  },
+  {
+   "start": 0.6800000000000068,
+   "end": 0.7999999999999972,
+   "word": "send",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 8
+  },
+  {
+   "start": 0.7999999999999972,
+   "end": 0.9300000000000068,
+   "word": "or",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 8
+  },
+  {
+   "start": 0.9300000000000068,
+   "end": 1.3900000000000006,
+   "word": "receive",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 8
+  },
+  {
+   "start": 1.3900000000000006,
+   "end": 1.5699999999999932,
+   "word": "the",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 8
+  },
+  {
+   "start": 1.5699999999999932,
+   "end": 2.549999999999997,
+   "word": "information,",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 8
+  },
+  {
+   "start": 2.549999999999997,
+   "end": 2.6700000000000017,
+   "word": "both",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 8
+  },
+  {
+   "start": 2.6700000000000017,
+   "end": 2.8599999999999994,
+   "word": "the",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 8
+  },
+  {
+   "start": 2.8599999999999994,
+   "end": 3.3100000000000023,
+   "word": "devices",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 8
+  },
+  {
+   "start": 3.3100000000000023,
+   "end": 3.4399999999999977,
+   "word": "go",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 8
+  },
+  {
+   "start": 3.4399999999999977,
+   "end": 3.6899999999999977,
+   "word": "into",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 8
+  },
+  {
+   "start": 3.6899999999999977,
+   "end": 3.760000000000005,
+   "word": "a",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 8
+  },
+  {
+   "start": 3.760000000000005,
+   "end": 4.209999999999994,
+   "word": "special",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 8
+  },
+  {
+   "start": 4.209999999999994,
+   "end": 4.8700000000000045,
+   "word": "Wi-Fi",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 8
+  },
+  {
+   "start": 4.8700000000000045,
+   "end": 4.980000000000004,
+   "word": "Direct",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 8
+  },
+  {
+   "start": 4.980000000000004,
+   "end": 5.290000000000006,
+   "word": "mode",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 8
+  },
+  {
+   "start": 5.290000000000006,
+   "end": 5.700000000000003,
+   "word": "where",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 8
+  },
+  {
+   "start": 5.700000000000003,
+   "end": 5.890000000000001,
+   "word": "they",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 8
+  },
+  {
+   "start": 5.890000000000001,
+   "end": 6.099999999999994,
+   "word": "set",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 8
+  },
+  {
+   "start": 6.099999999999994,
+   "end": 6.269999999999996,
+   "word": "up",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 8
+  },
+  {
+   "start": 6.269999999999996,
+   "end": 6.840000000000003,
+   "word": "another",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 8
+  },
+  {
+   "start": 6.840000000000003,
+   "end": 7.209999999999994,
+   "word": "channel",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 8
+  },
+  {
+   "start": 7.209999999999994,
+   "end": 7.510000000000005,
+   "word": "over",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 8
+  },
+  {
+   "start": 7.510000000000005,
+   "end": 7.709999999999994,
+   "word": "the",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 8
+  },
+  {
+   "start": 7.709999999999994,
+   "end": 8.200000000000003,
+   "word": "Wi-Fi,",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 8
+  },
+  {
+   "start": 8.200000000000003,
+   "end": 8.409999999999997,
+   "word": "not",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 8
+  },
+  {
+   "start": 8.409999999999997,
+   "end": 8.689999999999998,
+   "word": "over",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 8
+  },
+  {
+   "start": 8.689999999999998,
+   "end": 8.900000000000006,
+   "word": "the",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 8
+  },
+  {
+   "start": 8.900000000000006,
+   "end": 9.829999999999998,
+   "word": "Bluetooth,",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 8
+  },
+  {
+   "start": 9.829999999999998,
+   "end": 9.89,
+   "word": "and",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 8
+  },
+  {
+   "start": 9.89,
+   "end": 10.260000000000005,
+   "word": "they",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 8
+  },
+  {
+   "start": 10.260000000000005,
+   "end": 10.560000000000002,
+   "word": "can",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 8
+  },
+  {
+   "start": 10.560000000000002,
+   "end": 10.920000000000002,
+   "word": "share",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 8
+  },
+  {
+   "start": 10.920000000000002,
+   "end": 10.980000000000004,
+   "word": "the",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 8
+  },
+  {
+   "start": 10.980000000000004,
+   "end": 11.670000000000002,
+   "word": "information",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 8
+  },
+  {
+   "start": 11.670000000000002,
+   "end": 12.120000000000005,
+   "word": "using",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 8
+  },
+  {
+   "start": 12.120000000000005,
+   "end": 12.260000000000005,
+   "word": "that",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 8
+  },
+  {
+   "start": 12.260000000000005,
+   "end": 12.790000000000006,
+   "word": "Wi-Fi",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 8
+  },
+  {
+   "start": 12.790000000000006,
+   "end": 12.969999999999999,
+   "word": "Direct",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 8
+  },
+  {
+   "start": 12.969999999999999,
+   "end": 13.549999999999997,
+   "word": "channel,",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 8
+  },
+  {
+   "start": 13.230000000000004,
+   "end": 13.549999999999997,
+   "word": "Aaand",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 8
+  },
+  {
+   "start": 13.549999999999997,
+   "end": 13.939999999999998,
+   "word": "once",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 8
+  },
+  {
+   "start": 13.939999999999998,
+   "end": 14.090000000000003,
+   "word": "they",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 8
+  },
+  {
+   "start": 14.090000000000003,
+   "end": 14.36,
+   "word": "have",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 8
+  },
+  {
+   "start": 14.36,
+   "end": 14.620000000000005,
+   "word": "this",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 8
+  },
+  {
+   "start": 14.620000000000005,
+   "end": 15.079999999999998,
+   "word": "Wi-Fi",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 8
+  },
+  {
+   "start": 15.079999999999998,
+   "end": 15.36,
+   "word": "Direct",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 8
+  },
+  {
+   "start": 15.36,
+   "end": 15.840000000000003,
+   "word": "channel",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 8
+  },
+  {
+   "start": 15.840000000000003,
+   "end": 16.260000000000005,
+   "word": "setup",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 8
+  },
+  {
+   "start": 16.260000000000005,
+   "end": 16.67,
+   "word": "between",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 8
+  },
+  {
+   "start": 16.67,
+   "end": 16.97,
+   "word": "these",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 8
+  },
+  {
+   "start": 16.97,
+   "end": 17.150000000000006,
+   "word": "two",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 8
+  },
+  {
+   "start": 17.150000000000006,
+   "end": 18.069999999999993,
+   "word": "devices,",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 8
+  },
+  {
+   "start": 18.069999999999993,
+   "end": 18.180000000000007,
+   "word": "they",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 8
+  },
+  {
+   "start": 18.180000000000007,
+   "end": 18.540000000000006,
+   "word": "can",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 8
+  },
+  {
+   "start": 18.540000000000006,
+   "end": 18.819999999999993,
+   "word": "easily",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 8
+  },
+  {
+   "start": 18.819999999999993,
+   "end": 19.14,
+   "word": "share",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 8
+  },
+  {
+   "start": 19.14,
+   "end": 19.540000000000006,
+   "word": "the",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 8
+  },
+  {
+   "start": 19.540000000000006,
+   "end": 20.040000000000006,
+   "word": "information",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 8
+  },
+  {
+   "start": 20.040000000000006,
+   "end": 20.36,
+   "word": "which",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 8
+  },
+  {
+   "start": 20.36,
+   "end": 20.480000000000004,
+   "word": "is",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 8
+  },
+  {
+   "start": 20.480000000000004,
+   "end": 20.730000000000004,
+   "word": "much",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 8
+  },
+  {
+   "start": 20.730000000000004,
+   "end": 20.980000000000004,
+   "word": "more",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 8
+  },
+  {
+   "start": 20.980000000000004,
+   "end": 21.36,
+   "word": "faster",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 8
+  },
+  {
+   "start": 21.36,
+   "end": 21.480000000000004,
+   "word": "as",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 8
+  },
+  {
+   "start": 21.480000000000004,
+   "end": 22.0,
+   "word": "compared",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 8
+  },
+  {
+   "start": 22.0,
+   "end": 22.11,
+   "word": "to",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 8
+  },
+  {
+   "start": 22.11,
+   "end": 22.299999999999997,
+   "word": "the",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 8
+  },
+  {
+   "start": 22.299999999999997,
+   "end": 22.879999999999995,
+   "word": "Bluetooth",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 8
+  },
+  {
+   "start": 22.879999999999995,
+   "end": 23.58,
+   "word": "channel.",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 8
+  },
+  {
+   "start": 0.0,
+   "end": 0.29999999999999716,
+   "word": "And",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 9
+  },
+  {
+   "start": 0.29999999999999716,
+   "end": 0.29999999999999716,
+   "word": "so",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 9
+  },
+  {
+   "start": 0.29999999999999716,
+   "end": 0.480000000000004,
+   "word": "the",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 9
+  },
+  {
+   "start": 0.480000000000004,
+   "end": 0.9000000000000057,
+   "word": "AirDrop",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 9
+  },
+  {
+   "start": 0.9000000000000057,
+   "end": 1.1500000000000057,
+   "word": "kind",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 9
+  },
+  {
+   "start": 1.1500000000000057,
+   "end": 1.2900000000000063,
+   "word": "of",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 9
+  },
+  {
+   "start": 1.2900000000000063,
+   "end": 1.8599999999999994,
+   "word": "combines",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 9
+  },
+  {
+   "start": 1.8599999999999994,
+   "end": 2.010000000000005,
+   "word": "both",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 9
+  },
+  {
+   "start": 2.010000000000005,
+   "end": 2.530000000000001,
+   "word": "these",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 9
+  },
+  {
+   "start": 2.530000000000001,
+   "end": 3.0600000000000023,
+   "word": "technologies",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 9
+  },
+  {
+   "start": 3.0600000000000023,
+   "end": 3.180000000000007,
+   "word": "to",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 9
+  },
+  {
+   "start": 3.180000000000007,
+   "end": 3.430000000000007,
+   "word": "make",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 9
+  },
+  {
+   "start": 3.430000000000007,
+   "end": 3.549999999999997,
+   "word": "it",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 9
+  },
+  {
+   "start": 3.549999999999997,
+   "end": 3.8100000000000023,
+   "word": "work",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 9
+  },
+  {
+   "start": 3.8100000000000023,
+   "end": 3.980000000000004,
+   "word": "and",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 9
+  },
+  {
+   "start": 3.980000000000004,
+   "end": 4.420000000000002,
+   "word": "that's",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 9
+  },
+  {
+   "start": 4.420000000000002,
+   "end": 4.700000000000003,
+   "word": "it.",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 9
+  }
+ ],
+ "sfx": [
+  {
+   "scene": 1,
+   "path": "/Users/srirajdev/development/Content-Creation/VideoEditor/Brand Kit/sfx/pop.wav",
+   "at": 2.0,
+   "name": "pop"
+  },
+  {
+   "scene": 1,
+   "path": "/Users/srirajdev/development/Content-Creation/VideoEditor/Brand Kit/sfx/pop.wav",
+   "at": 4.85,
+   "name": "pop"
+  },
+  {
+   "scene": 1,
+   "path": "/Users/srirajdev/development/Content-Creation/VideoEditor/Brand Kit/sfx/pop.wav",
+   "at": 11.4,
+   "name": "pop"
+  },
+  {
+   "scene": 2,
+   "path": "/Users/srirajdev/development/Content-Creation/VideoEditor/Brand Kit/sfx/light_switch.wav",
+   "at": 7.6,
+   "name": "light_switch"
+  },
+  {
+   "scene": 3,
+   "path": "/Users/srirajdev/development/Content-Creation/VideoEditor/Brand Kit/sfx/pop.wav",
+   "at": 11.75,
+   "name": "pop"
+  },
+  {
+   "scene": 3,
+   "path": "/Users/srirajdev/development/Content-Creation/VideoEditor/Brand Kit/sfx/pop.wav",
+   "at": 12.45,
+   "name": "pop"
+  },
+  {
+   "scene": 3,
+   "path": "/Users/srirajdev/development/Content-Creation/VideoEditor/Brand Kit/sfx/pop.wav",
+   "at": 12.85,
+   "name": "pop"
+  },
+  {
+   "scene": 5,
+   "path": "/Users/srirajdev/development/Content-Creation/VideoEditor/Brand Kit/sfx/pop.wav",
+   "at": 4.0,
+   "name": "pop"
+  },
+  {
+   "scene": 8,
+   "path": "/Users/srirajdev/development/Content-Creation/VideoEditor/Brand Kit/sfx/ding.wav",
+   "at": 0.9,
+   "name": "ding"
+  },
+  {
+   "scene": 8,
+   "path": "/Users/srirajdev/development/Content-Creation/VideoEditor/Brand Kit/sfx/whoosh.wav",
+   "at": 10.0,
+   "name": "whoosh"
+  }
+ ],
+ "grade": {
+  "look": "bright",
+  "vignette": false,
+  "grain": false
+ },
+ "audio": {
+  "clean": true,
+  "preview_music": "/Users/srirajdev/development/Content-Creation/VideoEditor/Brand Kit/music/Inspired.mp3",
+  "preview_music_start": 0
+ },
+ "post": {
+  "caption": "How does AirDrop send a 1 GB file in under a minute, with NO internet? Bluetooth to find, Wi-Fi to send. #airdrop #quickshare #tech #howitworks",
+  "cover_text": "HOW DOES\nAIRDROP WORK?",
+  "cover_time": 3.0
+ },
+ "caption_y": 960
+}

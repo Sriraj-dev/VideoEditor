@@ -1,0 +1,7 @@
+#!/bin/zsh
+# yt-dlp from the editor venv, using Node.js as the JavaScript runtime (needed for YouTube).
+HERE="${0:A:h}/../.."
+NODE="$(command -v node)"
+extra=()
+[[ -n "$NODE" ]] && extra=(--js-runtimes "node:$NODE")
+exec "$HERE/engines/venv/bin/yt-dlp" "${extra[@]}" "$@"

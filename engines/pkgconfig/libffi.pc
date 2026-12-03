@@ -1,0 +1,7 @@
+prefix=/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr
+includedir=${prefix}/include
+Name: libffi
+Description: macOS system libffi (shim)
+Version: 3.4.0
+Libs: -lffi
+Cflags: -I${includedir}

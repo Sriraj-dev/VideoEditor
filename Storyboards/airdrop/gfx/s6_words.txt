@@ -1,0 +1,18 @@
+scene 6 duration 6.54s (times relative to clip start)
+0.00 So,
+0.30 what
+0.72 exactly
+1.13 is
+1.29 this
+1.58 AirDrop
+2.10 doing?
+2.76 AirDrop
+3.20 technically
+3.89 combines
+4.36 these
+4.85 two
+4.89 technologies
+5.68 to
+5.79 make
+6.01 it
+6.12 work.

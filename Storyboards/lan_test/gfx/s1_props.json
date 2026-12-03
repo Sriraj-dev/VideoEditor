@@ -1,0 +1,271 @@
+{
+ "title": "",
+ "dur": 5.45,
+ "bg": "dark",
+ "actors": [
+  {
+   "x": 0.19,
+   "size": 500,
+   "accent": "#4DA3FF",
+   "phone": true,
+   "seat": true,
+   "track": [
+    {
+     "t": 0,
+     "pose": "sitPhone",
+     "mood": "happy"
+    },
+    {
+     "t": 1.6,
+     "pose": {
+      "torso": 4,
+      "head": 12,
+      "ls": -45,
+      "le": 100,
+      "rs": 22,
+      "re": 158,
+      "lh": -80,
+      "lk": 80,
+      "rh": 80,
+      "rk": -80
+     },
+     "mood": "sad",
+     "dur": 0.25
+    },
+    {
+     "t": 2.45,
+     "pose": "sitPhone",
+     "mood": "neutral"
+    },
+    {
+     "t": 3.6,
+     "pose": {
+      "torso": 0,
+      "head": 10,
+      "ls": -45,
+      "le": 100,
+      "rs": 62,
+      "re": 80,
+      "lh": -80,
+      "lk": 80,
+      "rh": 80,
+      "rk": -80
+     },
+     "mood": "think"
+    },
+    {
+     "t": 4.85,
+     "pose": "sitPhone",
+     "mood": "happy"
+    }
+   ],
+   "mark": [
+    {
+     "t": 3.75,
+     "dur": 1.2,
+     "text": "?",
+     "color": "#4DA3FF"
+    }
+   ]
+  },
+  {
+   "x": 0.5,
+   "size": 500,
+   "accent": "#FF8A2A",
+   "phone": true,
+   "seat": true,
+   "track": [
+    {
+     "t": 0,
+     "pose": "sitPhone",
+     "mood": "happy"
+    },
+    {
+     "t": 1.3,
+     "pose": {
+      "torso": 0,
+      "head": 0,
+      "ls": -45,
+      "le": 100,
+      "rs": 150,
+      "re": 12,
+      "lh": -80,
+      "lk": 80,
+      "rh": 80,
+      "rk": -80
+     },
+     "mood": "wow",
+     "dur": 0.22
+    },
+    {
+     "t": 2.4,
+     "pose": "sitPhone",
+     "mood": "happy"
+    },
+    {
+     "t": 3.6,
+     "pose": {
+      "torso": 0,
+      "head": 10,
+      "ls": -30,
+      "le": 95,
+      "rs": 28,
+      "re": 150,
+      "lh": -80,
+      "lk": 80,
+      "rh": 80,
+      "rk": -80
+     },
+     "mood": "think"
+    },
+    {
+     "t": 4.85,
+     "pose": "sitPhone",
+     "mood": "happy"
+    }
+   ],
+   "say": [
+    {
+     "t": 1.35,
+     "dur": 1.05,
+     "text": "HEADSHOT!"
+    }
+   ],
+   "mark": [
+    {
+     "t": 3.65,
+     "dur": 1.4,
+     "text": "?",
+     "color": "#FFE500"
+    }
+   ]
+  },
+  {
+   "x": 0.81,
+   "size": 500,
+   "accent": "#4BE37A",
+   "phone": true,
+   "seat": true,
+   "track": [
+    {
+     "t": 0,
+     "pose": "sitPhone",
+     "mood": "happy"
+    },
+    {
+     "t": 1.65,
+     "pose": {
+      "torso": -4,
+      "head": -4,
+      "ls": -48,
+      "le": -105,
+      "rs": 45,
+      "re": -100,
+      "lh": -80,
+      "lk": 80,
+      "rh": 80,
+      "rk": -80
+     },
+     "mood": "wow",
+     "dur": 0.22
+    },
+    {
+     "t": 2.45,
+     "pose": "sitPhone",
+     "mood": "happy"
+    },
+    {
+     "t": 3.7,
+     "pose": {
+      "torso": 0,
+      "head": -10,
+      "ls": -45,
+      "le": 100,
+      "rs": 45,
+      "re": -100,
+      "lh": -80,
+      "lk": 80,
+      "rh": 80,
+      "rk": -80
+     },
+     "mood": "think"
+    },
+    {
+     "t": 4.85,
+     "pose": "sitPhone",
+     "mood": "happy"
+    }
+   ],
+   "mark": [
+    {
+     "t": 3.85,
+     "dur": 1.1,
+     "text": "?",
+     "color": "#4BE37A"
+    }
+   ]
+  }
+ ],
+ "dots": [
+  {
+   "from": 1,
+   "to": 0,
+   "every": 0.7,
+   "travel": 0.5,
+   "t0": 0.1,
+   "r": 14
+  },
+  {
+   "from": 0,
+   "to": 1,
+   "every": 0.7,
+   "travel": 0.5,
+   "t0": 0.45,
+   "r": 14
+  },
+  {
+   "from": 1,
+   "to": 2,
+   "every": 0.7,
+   "travel": 0.5,
+   "t0": 0.25,
+   "r": 14
+  },
+  {
+   "from": 2,
+   "to": 1,
+   "every": 0.7,
+   "travel": 0.5,
+   "t0": 0.6,
+   "r": 14
+  },
+  {
+   "from": 0,
+   "to": 2,
+   "every": 1.1,
+   "travel": 0.75,
+   "t0": 0.3,
+   "arc": 170,
+   "r": 14
+  },
+  {
+   "from": 2,
+   "to": 0,
+   "every": 1.1,
+   "travel": 0.75,
+   "t0": 0.85,
+   "arc": 210,
+   "r": 14
+  }
+ ],
+ "badges": [
+  {
+   "t": 2.15,
+   "kind": "nowifi",
+   "x": 0.86,
+   "y": 0.15,
+   "size": 0.075,
+   "label": "NO INTERNET"
+  }
+ ]
+}

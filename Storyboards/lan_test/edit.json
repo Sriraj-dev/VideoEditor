@@ -1,0 +1,2341 @@
+{
+ "title": "LAN test (placeholder voice)",
+ "idea": "Networking Part 1: Mini Militia without internet",
+ "emphasis": [
+  "lan",
+  "router",
+  "hotspot",
+  "postman",
+  "room"
+ ],
+ "spell": {
+  "via": "wire",
+  "lan": "LAN"
+ },
+ "scenes": [
+  {
+   "id": 1,
+   "src": "/Users/srirajdev/.cache/vedit-scratch/lan_test/talk.mp4",
+   "in": 0,
+   "out": 5.45,
+   "face_y": 0.4,
+   "board": {
+    "what": "Hook",
+    "cut": "cut",
+    "text": "-",
+    "effect": "-",
+    "sound": "-",
+    "music": "-"
+   },
+   "layout": "split",
+   "graphic": "/Users/srirajdev/development/Content-Creation/VideoEditor/Storyboards/lan_test/gfx/s1.mov",
+   "graphic_pos": "top",
+   "face_zoom": 1.1
+  },
+  {
+   "id": 2,
+   "src": "/Users/srirajdev/.cache/vedit-scratch/lan_test/talk.mp4",
+   "in": 5.45,
+   "out": 12.6,
+   "face_y": 0.4,
+   "board": {
+    "what": "Wire",
+    "cut": "cut",
+    "text": "-",
+    "effect": "-",
+    "sound": "-",
+    "music": "-"
+   },
+   "layout": "split",
+   "graphic": "/Users/srirajdev/development/Content-Creation/VideoEditor/Storyboards/lan_test/gfx/s2.mov",
+   "graphic_pos": "top",
+   "face_zoom": 1.1
+  },
+  {
+   "id": 3,
+   "src": "/Users/srirajdev/.cache/vedit-scratch/lan_test/talk.mp4",
+   "in": 12.6,
+   "out": 21.65,
+   "face_y": 0.4,
+   "board": {
+    "what": "LAN",
+    "cut": "cut",
+    "text": "-",
+    "effect": "-",
+    "sound": "-",
+    "music": "-"
+   },
+   "layout": "split",
+   "graphic": "/Users/srirajdev/development/Content-Creation/VideoEditor/Storyboards/lan_test/gfx/s3.mov",
+   "graphic_pos": "top",
+   "face_zoom": 1.1
+  },
+  {
+   "id": 4,
+   "src": "/Users/srirajdev/.cache/vedit-scratch/lan_test/talk.mp4",
+   "in": 21.65,
+   "out": 32.35,
+   "face_y": 0.4,
+   "board": {
+    "what": "Router",
+    "cut": "cut",
+    "text": "-",
+    "effect": "-",
+    "sound": "-",
+    "music": "-"
+   },
+   "layout": "split",
+   "graphic": "/Users/srirajdev/development/Content-Creation/VideoEditor/Storyboards/lan_test/gfx/s4.mov",
+   "graphic_pos": "top",
+   "face_zoom": 1.1
+  },
+  {
+   "id": 5,
+   "src": "/Users/srirajdev/.cache/vedit-scratch/lan_test/talk.mp4",
+   "in": 32.35,
+   "out": 49.5,
+   "face_y": 0.4,
+   "board": {
+    "what": "Postman",
+    "cut": "cut",
+    "text": "-",
+    "effect": "-",
+    "sound": "-",
+    "music": "-"
+   },
+   "layout": "split",
+   "graphic": "/Users/srirajdev/development/Content-Creation/VideoEditor/Storyboards/lan_test/gfx/s5.mov",
+   "graphic_pos": "top",
+   "face_zoom": 1.1
+  },
+  {
+   "id": 6,
+   "src": "/Users/srirajdev/.cache/vedit-scratch/lan_test/talk.mp4",
+   "in": 49.5,
+   "out": 57.7,
+   "face_y": 0.4,
+   "board": {
+    "what": "Aha",
+    "cut": "cut",
+    "text": "-",
+    "effect": "-",
+    "sound": "-",
+    "music": "-"
+   },
+   "layout": "split",
+   "graphic": "/Users/srirajdev/development/Content-Creation/VideoEditor/Storyboards/lan_test/gfx/s6.mov",
+   "graphic_pos": "top",
+   "face_zoom": 1.1
+  },
+  {
+   "id": 7,
+   "src": "/Users/srirajdev/.cache/vedit-scratch/lan_test/talk.mp4",
+   "in": 57.7,
+   "out": 60.95,
+   "face_y": 0.4,
+   "board": {
+    "what": "Limit",
+    "cut": "cut",
+    "text": "-",
+    "effect": "-",
+    "sound": "-",
+    "music": "-"
+   },
+   "layout": "split",
+   "graphic": "/Users/srirajdev/development/Content-Creation/VideoEditor/Storyboards/lan_test/gfx/s7_split.mp4",
+   "graphic_pos": "top",
+   "face_zoom": 1.1
+  },
+  {
+   "id": 8,
+   "src": "/Users/srirajdev/.cache/vedit-scratch/lan_test/talk.mp4",
+   "in": 60.95,
+   "out": 67.83,
+   "face_y": 0.4,
+   "board": {
+    "what": "Cliffhanger",
+    "cut": "cut",
+    "text": "-",
+    "effect": "-",
+    "sound": "-",
+    "music": "-"
+   },
+   "punch": [
+    [
+     0.1,
+     1.2,
+     0.1
+    ]
+   ]
+  }
+ ],
+ "words": [
+  {
+   "start": 0.01,
+   "end": 0.35,
+   "word": "Remember",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 1
+  },
+  {
+   "start": 0.35,
+   "end": 0.66,
+   "word": "playing",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 1
+  },
+  {
+   "start": 0.66,
+   "end": 0.83,
+   "word": "Mini",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 1
+  },
+  {
+   "start": 0.83,
+   "end": 1.13,
+   "word": "Militia",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 1
+  },
+  {
+   "start": 1.13,
+   "end": 1.3,
+   "word": "with",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 1
+  },
+  {
+   "start": 1.3,
+   "end": 1.47,
+   "word": "your",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 1
+  },
+  {
+   "start": 1.47,
+   "end": 1.92,
+   "word": "friends,",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 1
+  },
+  {
+   "start": 1.92,
+   "end": 2.12,
+   "word": "with",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 1
+  },
+  {
+   "start": 2.12,
+   "end": 2.22,
+   "word": "no",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 1
+  },
+  {
+   "start": 2.22,
+   "end": 2.68,
+   "word": "internet",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 1
+  },
+  {
+   "start": 2.68,
+   "end": 2.72,
+   "word": "at",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 1
+  },
+  {
+   "start": 2.72,
+   "end": 3.05,
+   "word": "all?",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 1
+  },
+  {
+   "start": 3.05,
+   "end": 3.18,
+   "word": "Ever",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 1
+  },
+  {
+   "start": 3.18,
+   "end": 3.47,
+   "word": "wondered",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 1
+  },
+  {
+   "start": 3.47,
+   "end": 3.6,
+   "word": "how",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 1
+  },
+  {
+   "start": 3.6,
+   "end": 3.82,
+   "word": "your",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 1
+  },
+  {
+   "start": 3.82,
+   "end": 4.1,
+   "word": "moves",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 1
+  },
+  {
+   "start": 4.1,
+   "end": 4.32,
+   "word": "were",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 1
+  },
+  {
+   "start": 4.32,
+   "end": 4.77,
+   "word": "reaching",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 1
+  },
+  {
+   "start": 4.77,
+   "end": 5.05,
+   "word": "their",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 1
+  },
+  {
+   "start": 5.05,
+   "end": 5.6,
+   "word": "phones?",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 1
+  },
+  {
+   "start": 0.14999999999999947,
+   "end": 0.41000000000000014,
+   "word": "Let's",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 2
+  },
+  {
+   "start": 0.41000000000000014,
+   "end": 0.5099999999999998,
+   "word": "go",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 2
+  },
+  {
+   "start": 0.5099999999999998,
+   "end": 0.8300000000000001,
+   "word": "back,",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 2
+  },
+  {
+   "start": 0.8300000000000001,
+   "end": 1.1799999999999997,
+   "word": "early",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 2
+  },
+  {
+   "start": 1.1799999999999997,
+   "end": 1.2800000000000002,
+   "word": "on,",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 2
+  },
+  {
+   "start": 1.2800000000000002,
+   "end": 1.38,
+   "word": "if",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 2
+  },
+  {
+   "start": 1.38,
+   "end": 1.54,
+   "word": "two",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 2
+  },
+  {
+   "start": 1.54,
+   "end": 2.09,
+   "word": "computers",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 2
+  },
+  {
+   "start": 2.09,
+   "end": 2.4299999999999997,
+   "word": "wanted",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 2
+  },
+  {
+   "start": 2.4299999999999997,
+   "end": 2.5300000000000002,
+   "word": "to",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 2
+  },
+  {
+   "start": 2.5300000000000002,
+   "end": 2.8500000000000005,
+   "word": "talk,",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 2
+  },
+  {
+   "start": 2.8500000000000005,
+   "end": 2.9799999999999995,
+   "word": "you",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 2
+  },
+  {
+   "start": 2.9799999999999995,
+   "end": 3.45,
+   "word": "connected",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 2
+  },
+  {
+   "start": 3.45,
+   "end": 3.63,
+   "word": "them",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 2
+  },
+  {
+   "start": 3.63,
+   "end": 3.88,
+   "word": "with",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 2
+  },
+  {
+   "start": 3.88,
+   "end": 3.88,
+   "word": "a",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 2
+  },
+  {
+   "start": 3.88,
+   "end": 4.339999999999999,
+   "word": "cable,",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 2
+  },
+  {
+   "start": 4.339999999999999,
+   "end": 4.430000000000001,
+   "word": "data",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 2
+  },
+  {
+   "start": 4.430000000000001,
+   "end": 4.63,
+   "word": "went",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 2
+  },
+  {
+   "start": 4.63,
+   "end": 4.9799999999999995,
+   "word": "through",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 2
+  },
+  {
+   "start": 4.9799999999999995,
+   "end": 5.13,
+   "word": "the",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 2
+  },
+  {
+   "start": 5.13,
+   "end": 5.4799999999999995,
+   "word": "via,",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 2
+  },
+  {
+   "start": 5.4799999999999995,
+   "end": 5.579999999999999,
+   "word": "from",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 2
+  },
+  {
+   "start": 5.579999999999999,
+   "end": 5.7299999999999995,
+   "word": "one",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 2
+  },
+  {
+   "start": 5.7299999999999995,
+   "end": 6.1499999999999995,
+   "word": "machine",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 2
+  },
+  {
+   "start": 6.1499999999999995,
+   "end": 6.329999999999999,
+   "word": "to",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 2
+  },
+  {
+   "start": 6.329999999999999,
+   "end": 6.6000000000000005,
+   "word": "the",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 2
+  },
+  {
+   "start": 6.6000000000000005,
+   "end": 7.3500000000000005,
+   "word": "other.",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 2
+  },
+  {
+   "start": 0.20000000000000107,
+   "end": 0.33999999999999986,
+   "word": "Now",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 3
+  },
+  {
+   "start": 0.33999999999999986,
+   "end": 0.6699999999999999,
+   "word": "connect",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 3
+  },
+  {
+   "start": 0.6699999999999999,
+   "end": 0.9100000000000001,
+   "word": "five",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 3
+  },
+  {
+   "start": 0.9100000000000001,
+   "end": 1.2800000000000011,
+   "word": "computers",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 3
+  },
+  {
+   "start": 1.2800000000000011,
+   "end": 1.5199999999999996,
+   "word": "like",
+   "filler": false,
+   "soft_filler": true,
+   "scene": 3
+  },
+  {
+   "start": 1.5199999999999996,
+   "end": 1.75,
+   "word": "that,",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 3
+  },
+  {
+   "start": 1.75,
+   "end": 2.040000000000001,
+   "word": "and",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 3
+  },
+  {
+   "start": 2.040000000000001,
+   "end": 2.0500000000000007,
+   "word": "any",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 3
+  },
+  {
+   "start": 2.0500000000000007,
+   "end": 2.200000000000001,
+   "word": "one",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 3
+  },
+  {
+   "start": 2.200000000000001,
+   "end": 2.3100000000000005,
+   "word": "of",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 3
+  },
+  {
+   "start": 2.3100000000000005,
+   "end": 2.530000000000001,
+   "word": "them",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 3
+  },
+  {
+   "start": 2.530000000000001,
+   "end": 2.6899999999999995,
+   "word": "can",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 3
+  },
+  {
+   "start": 2.6899999999999995,
+   "end": 2.91,
+   "word": "send",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 3
+  },
+  {
+   "start": 2.91,
+   "end": 3.16,
+   "word": "data",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 3
+  },
+  {
+   "start": 3.16,
+   "end": 3.280000000000001,
+   "word": "to",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 3
+  },
+  {
+   "start": 3.280000000000001,
+   "end": 3.549999999999999,
+   "word": "any",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 3
+  },
+  {
+   "start": 3.549999999999999,
+   "end": 4.299999999999999,
+   "word": "other.",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 3
+  },
+  {
+   "start": 4.299999999999999,
+   "end": 4.529999999999999,
+   "word": "That's",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 3
+  },
+  {
+   "start": 4.529999999999999,
+   "end": 4.729999999999999,
+   "word": "it,",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 3
+  },
+  {
+   "start": 4.729999999999999,
+   "end": 4.9399999999999995,
+   "word": "that's",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 3
+  },
+  {
+   "start": 4.9399999999999995,
+   "end": 4.979999999999999,
+   "word": "a",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 3
+  },
+  {
+   "start": 4.979999999999999,
+   "end": 5.360000000000001,
+   "word": "network,",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 3
+  },
+  {
+   "start": 5.360000000000001,
+   "end": 5.479999999999999,
+   "word": "and",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 3
+  },
+  {
+   "start": 5.479999999999999,
+   "end": 5.840000000000002,
+   "word": "because",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 3
+  },
+  {
+   "start": 5.840000000000002,
+   "end": 6.000000000000002,
+   "word": "it's",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 3
+  },
+  {
+   "start": 6.000000000000002,
+   "end": 6.17,
+   "word": "all",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 3
+  },
+  {
+   "start": 6.17,
+   "end": 6.33,
+   "word": "in",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 3
+  },
+  {
+   "start": 6.33,
+   "end": 6.450000000000001,
+   "word": "one",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 3
+  },
+  {
+   "start": 6.450000000000001,
+   "end": 6.840000000000002,
+   "word": "place,",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 3
+  },
+  {
+   "start": 6.840000000000002,
+   "end": 6.950000000000001,
+   "word": "we",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 3
+  },
+  {
+   "start": 6.950000000000001,
+   "end": 7.200000000000001,
+   "word": "call",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 3
+  },
+  {
+   "start": 7.200000000000001,
+   "end": 7.360000000000001,
+   "word": "it",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 3
+  },
+  {
+   "start": 7.360000000000001,
+   "end": 7.4300000000000015,
+   "word": "a",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 3
+  },
+  {
+   "start": 7.4300000000000015,
+   "end": 7.820000000000002,
+   "word": "local",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 3
+  },
+  {
+   "start": 7.820000000000002,
+   "end": 8.13,
+   "word": "area",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 3
+  },
+  {
+   "start": 8.13,
+   "end": 8.820000000000002,
+   "word": "network,",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 3
+  },
+  {
+   "start": 8.820000000000002,
+   "end": 8.889999999999999,
+   "word": "a",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 3
+  },
+  {
+   "start": 8.889999999999999,
+   "end": 9.4,
+   "word": "LAN.",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 3
+  },
+  {
+   "start": 0.05000000000000071,
+   "end": 0.33000000000000185,
+   "word": "Today",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 4
+  },
+  {
+   "start": 0.33000000000000185,
+   "end": 0.46000000000000085,
+   "word": "we",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 4
+  },
+  {
+   "start": 0.46000000000000085,
+   "end": 0.7200000000000024,
+   "word": "don't",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 4
+  },
+  {
+   "start": 0.7200000000000024,
+   "end": 0.9500000000000028,
+   "word": "need",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 4
+  },
+  {
+   "start": 0.9500000000000028,
+   "end": 1.120000000000001,
+   "word": "all",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 4
+  },
+  {
+   "start": 1.120000000000001,
+   "end": 1.4100000000000001,
+   "word": "those",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 4
+  },
+  {
+   "start": 1.4100000000000001,
+   "end": 1.8900000000000006,
+   "word": "wires,",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 4
+  },
+  {
+   "start": 1.8900000000000006,
+   "end": 1.9500000000000028,
+   "word": "a",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 4
+  },
+  {
+   "start": 1.9500000000000028,
+   "end": 2.210000000000001,
+   "word": "router",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 4
+  },
+  {
+   "start": 2.210000000000001,
+   "end": 2.4200000000000017,
+   "word": "does",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 4
+  },
+  {
+   "start": 2.4200000000000017,
+   "end": 2.580000000000002,
+   "word": "the",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 4
+  },
+  {
+   "start": 2.580000000000002,
+   "end": 2.7900000000000027,
+   "word": "same",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 4
+  },
+  {
+   "start": 2.7900000000000027,
+   "end": 3.09,
+   "word": "job,",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 4
+  },
+  {
+   "start": 3.09,
+   "end": 3.7200000000000024,
+   "word": "wirelessly,",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 4
+  },
+  {
+   "start": 3.7200000000000024,
+   "end": 3.830000000000002,
+   "word": "it",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 4
+  },
+  {
+   "start": 3.830000000000002,
+   "end": 4.120000000000001,
+   "word": "talks",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 4
+  },
+  {
+   "start": 4.120000000000001,
+   "end": 4.200000000000003,
+   "word": "to",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 4
+  },
+  {
+   "start": 4.200000000000003,
+   "end": 4.490000000000002,
+   "word": "every",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 4
+  },
+  {
+   "start": 4.490000000000002,
+   "end": 4.84,
+   "word": "device",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 4
+  },
+  {
+   "start": 4.84,
+   "end": 5.130000000000003,
+   "word": "using",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 4
+  },
+  {
+   "start": 5.130000000000003,
+   "end": 5.420000000000002,
+   "word": "radio",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 4
+  },
+  {
+   "start": 5.420000000000002,
+   "end": 5.82,
+   "word": "waves,",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 4
+  },
+  {
+   "start": 5.82,
+   "end": 6.16,
+   "word": "that's",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 4
+  },
+  {
+   "start": 6.16,
+   "end": 6.390000000000001,
+   "word": "what",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 4
+  },
+  {
+   "start": 6.390000000000001,
+   "end": 6.66,
+   "word": "Wi-Fi",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 4
+  },
+  {
+   "start": 6.66,
+   "end": 7.0,
+   "word": "is,",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 4
+  },
+  {
+   "start": 7.0,
+   "end": 7.25,
+   "word": "and",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 4
+  },
+  {
+   "start": 7.25,
+   "end": 7.300000000000001,
+   "word": "when",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 4
+  },
+  {
+   "start": 7.300000000000001,
+   "end": 7.43,
+   "word": "you",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 4
+  },
+  {
+   "start": 7.43,
+   "end": 7.600000000000001,
+   "word": "turn",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 4
+  },
+  {
+   "start": 7.600000000000001,
+   "end": 7.68,
+   "word": "on",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 4
+  },
+  {
+   "start": 7.68,
+   "end": 7.880000000000003,
+   "word": "your",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 4
+  },
+  {
+   "start": 7.880000000000003,
+   "end": 8.16,
+   "word": "phone's",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 4
+  },
+  {
+   "start": 8.16,
+   "end": 8.670000000000002,
+   "word": "hotspot,",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 4
+  },
+  {
+   "start": 8.670000000000002,
+   "end": 8.900000000000002,
+   "word": "your",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 4
+  },
+  {
+   "start": 8.900000000000002,
+   "end": 9.190000000000001,
+   "word": "phone",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 4
+  },
+  {
+   "start": 9.190000000000001,
+   "end": 9.720000000000002,
+   "word": "literally",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 4
+  },
+  {
+   "start": 9.720000000000002,
+   "end": 10.130000000000003,
+   "word": "becomes",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 4
+  },
+  {
+   "start": 10.130000000000003,
+   "end": 10.3,
+   "word": "the",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 4
+  },
+  {
+   "start": 10.3,
+   "end": 10.880000000000003,
+   "word": "router.",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 4
+  },
+  {
+   "start": 0.17999999999999972,
+   "end": 0.28999999999999915,
+   "word": "But",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 5
+  },
+  {
+   "start": 0.28999999999999915,
+   "end": 0.509999999999998,
+   "word": "how",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 5
+  },
+  {
+   "start": 0.509999999999998,
+   "end": 0.5399999999999991,
+   "word": "does",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 5
+  },
+  {
+   "start": 0.5399999999999991,
+   "end": 0.6499999999999986,
+   "word": "the",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 5
+  },
+  {
+   "start": 0.6499999999999986,
+   "end": 0.8699999999999974,
+   "word": "router",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 5
+  },
+  {
+   "start": 0.8699999999999974,
+   "end": 1.009999999999998,
+   "word": "know",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 5
+  },
+  {
+   "start": 1.009999999999998,
+   "end": 1.2199999999999989,
+   "word": "who's",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 5
+  },
+  {
+   "start": 1.2199999999999989,
+   "end": 2.240000000000002,
+   "word": "who?",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 5
+  },
+  {
+   "start": 2.240000000000002,
+   "end": 2.3900000000000006,
+   "word": "When",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 5
+  },
+  {
+   "start": 2.3900000000000006,
+   "end": 2.509999999999998,
+   "word": "you",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 5
+  },
+  {
+   "start": 2.509999999999998,
+   "end": 2.759999999999998,
+   "word": "join,",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 5
+  },
+  {
+   "start": 2.759999999999998,
+   "end": 2.8799999999999955,
+   "word": "the",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 5
+  },
+  {
+   "start": 2.8799999999999955,
+   "end": 3.1299999999999955,
+   "word": "router",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 5
+  },
+  {
+   "start": 3.1299999999999955,
+   "end": 3.3399999999999963,
+   "word": "gives",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 5
+  },
+  {
+   "start": 3.3399999999999963,
+   "end": 3.509999999999998,
+   "word": "your",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 5
+  },
+  {
+   "start": 3.509999999999998,
+   "end": 3.759999999999998,
+   "word": "device",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 5
+  },
+  {
+   "start": 3.759999999999998,
+   "end": 3.799999999999997,
+   "word": "a",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 5
+  },
+  {
+   "start": 3.799999999999997,
+   "end": 4.009999999999998,
+   "word": "local",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 5
+  },
+  {
+   "start": 4.009999999999998,
+   "end": 4.3799999999999955,
+   "word": "address,",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 5
+  },
+  {
+   "start": 4.3799999999999955,
+   "end": 4.759999999999998,
+   "word": "something",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 5
+  },
+  {
+   "start": 4.759999999999998,
+   "end": 4.93,
+   "word": "like",
+   "filler": false,
+   "soft_filler": true,
+   "scene": 5
+  },
+  {
+   "start": 4.93,
+   "end": 7.5,
+   "word": "192.168.1.5,",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 5
+  },
+  {
+   "start": 7.5,
+   "end": 7.699999999999996,
+   "word": "your",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 5
+  },
+  {
+   "start": 7.699999999999996,
+   "end": 8.009999999999998,
+   "word": "friend",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 5
+  },
+  {
+   "start": 8.009999999999998,
+   "end": 8.21,
+   "word": "gets",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 5
+  },
+  {
+   "start": 8.21,
+   "end": 8.61,
+   "word": ".6,",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 5
+  },
+  {
+   "start": 8.61,
+   "end": 8.969999999999999,
+   "word": "another",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 5
+  },
+  {
+   "start": 8.969999999999999,
+   "end": 9.409999999999997,
+   "word": "friend",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 5
+  },
+  {
+   "start": 9.409999999999997,
+   "end": 9.479999999999997,
+   "word": "gets",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 5
+  },
+  {
+   "start": 9.479999999999997,
+   "end": 10.019999999999996,
+   "word": ".7.",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 5
+  },
+  {
+   "start": 10.019999999999996,
+   "end": 10.11,
+   "word": "Now",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 5
+  },
+  {
+   "start": 10.11,
+   "end": 10.32,
+   "word": "every",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 5
+  },
+  {
+   "start": 10.32,
+   "end": 10.549999999999997,
+   "word": "move",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 5
+  },
+  {
+   "start": 10.549999999999997,
+   "end": 10.619999999999997,
+   "word": "you",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 5
+  },
+  {
+   "start": 10.619999999999997,
+   "end": 10.79,
+   "word": "make",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 5
+  },
+  {
+   "start": 10.79,
+   "end": 10.869999999999997,
+   "word": "in",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 5
+  },
+  {
+   "start": 10.869999999999997,
+   "end": 11.0,
+   "word": "the",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 5
+  },
+  {
+   "start": 11.0,
+   "end": 11.170000000000002,
+   "word": "game",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 5
+  },
+  {
+   "start": 11.170000000000002,
+   "end": 11.25,
+   "word": "is",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 5
+  },
+  {
+   "start": 11.25,
+   "end": 11.54,
+   "word": "broken",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 5
+  },
+  {
+   "start": 11.54,
+   "end": 11.75,
+   "word": "into",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 5
+  },
+  {
+   "start": 11.75,
+   "end": 12.019999999999996,
+   "word": "small",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 5
+  },
+  {
+   "start": 12.019999999999996,
+   "end": 12.579999999999998,
+   "word": "packets.",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 5
+  },
+  {
+   "start": 12.579999999999998,
+   "end": 12.75,
+   "word": "Each",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 5
+  },
+  {
+   "start": 12.75,
+   "end": 12.990000000000002,
+   "word": "with",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 5
+  },
+  {
+   "start": 12.990000000000002,
+   "end": 13.049999999999997,
+   "word": "the",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 5
+  },
+  {
+   "start": 13.049999999999997,
+   "end": 13.439999999999998,
+   "word": "address",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 5
+  },
+  {
+   "start": 13.439999999999998,
+   "end": 13.519999999999996,
+   "word": "it's",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 5
+  },
+  {
+   "start": 13.519999999999996,
+   "end": 13.740000000000002,
+   "word": "going",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 5
+  },
+  {
+   "start": 13.740000000000002,
+   "end": 13.899999999999999,
+   "word": "to,",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 5
+  },
+  {
+   "start": 13.899999999999999,
+   "end": 14.059999999999995,
+   "word": "the",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 5
+  },
+  {
+   "start": 14.059999999999995,
+   "end": 14.29,
+   "word": "router",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 5
+  },
+  {
+   "start": 14.29,
+   "end": 14.589999999999996,
+   "word": "reads",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 5
+  },
+  {
+   "start": 14.589999999999996,
+   "end": 14.64,
+   "word": "the",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 5
+  },
+  {
+   "start": 14.64,
+   "end": 15.019999999999996,
+   "word": "address",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 5
+  },
+  {
+   "start": 15.019999999999996,
+   "end": 15.229999999999997,
+   "word": "and",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 5
+  },
+  {
+   "start": 15.229999999999997,
+   "end": 15.799999999999997,
+   "word": "delivers",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 5
+  },
+  {
+   "start": 15.799999999999997,
+   "end": 16.08,
+   "word": "it,",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 5
+  },
+  {
+   "start": 16.08,
+   "end": 16.57,
+   "word": "exactly",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 5
+  },
+  {
+   "start": 16.57,
+   "end": 16.92,
+   "word": "like",
+   "filler": false,
+   "soft_filler": true,
+   "scene": 5
+  },
+  {
+   "start": 16.92,
+   "end": 16.93,
+   "word": "a",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 5
+  },
+  {
+   "start": 16.93,
+   "end": 17.699999999999996,
+   "word": "postman.",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 5
+  },
+  {
+   "start": 0.13000000000000256,
+   "end": 0.28000000000000114,
+   "word": "And",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 6
+  },
+  {
+   "start": 0.28000000000000114,
+   "end": 0.5900000000000034,
+   "word": "here's",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 6
+  },
+  {
+   "start": 0.5900000000000034,
+   "end": 0.75,
+   "word": "the",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 6
+  },
+  {
+   "start": 0.75,
+   "end": 0.9600000000000009,
+   "word": "best",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 6
+  },
+  {
+   "start": 0.9600000000000009,
+   "end": 1.3200000000000003,
+   "word": "part,",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 6
+  },
+  {
+   "start": 1.3200000000000003,
+   "end": 1.5700000000000003,
+   "word": "your",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 6
+  },
+  {
+   "start": 1.5700000000000003,
+   "end": 1.740000000000002,
+   "word": "data",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 6
+  },
+  {
+   "start": 1.740000000000002,
+   "end": 2.030000000000001,
+   "word": "never",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 6
+  },
+  {
+   "start": 2.030000000000001,
+   "end": 2.3200000000000003,
+   "word": "leaves",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 6
+  },
+  {
+   "start": 2.3200000000000003,
+   "end": 2.479999999999997,
+   "word": "the",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 6
+  },
+  {
+   "start": 2.479999999999997,
+   "end": 2.8200000000000003,
+   "word": "room,",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 6
+  },
+  {
+   "start": 2.8200000000000003,
+   "end": 2.9099999999999966,
+   "word": "it",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 6
+  },
+  {
+   "start": 2.9099999999999966,
+   "end": 3.1700000000000017,
+   "word": "never",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 6
+  },
+  {
+   "start": 3.1700000000000017,
+   "end": 3.3100000000000023,
+   "word": "goes",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 6
+  },
+  {
+   "start": 3.3100000000000023,
+   "end": 3.3999999999999986,
+   "word": "to",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 6
+  },
+  {
+   "start": 3.3999999999999986,
+   "end": 3.530000000000001,
+   "word": "the",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 6
+  },
+  {
+   "start": 3.530000000000001,
+   "end": 3.9200000000000017,
+   "word": "internet",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 6
+  },
+  {
+   "start": 3.9200000000000017,
+   "end": 4.090000000000003,
+   "word": "at",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 6
+  },
+  {
+   "start": 4.090000000000003,
+   "end": 4.359999999999999,
+   "word": "all,",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 6
+  },
+  {
+   "start": 4.359999999999999,
+   "end": 4.640000000000001,
+   "word": "that's",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 6
+  },
+  {
+   "start": 4.640000000000001,
+   "end": 4.780000000000001,
+   "word": "why",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 6
+  },
+  {
+   "start": 4.780000000000001,
+   "end": 4.869999999999997,
+   "word": "it",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 6
+  },
+  {
+   "start": 4.869999999999997,
+   "end": 5.100000000000001,
+   "word": "works",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 6
+  },
+  {
+   "start": 5.100000000000001,
+   "end": 5.289999999999999,
+   "word": "with",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 6
+  },
+  {
+   "start": 5.289999999999999,
+   "end": 5.380000000000003,
+   "word": "no",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 6
+  },
+  {
+   "start": 5.380000000000003,
+   "end": 5.880000000000003,
+   "word": "internet,",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 6
+  },
+  {
+   "start": 5.880000000000003,
+   "end": 6.079999999999998,
+   "word": "and",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 6
+  },
+  {
+   "start": 6.079999999999998,
+   "end": 6.280000000000001,
+   "word": "why",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 6
+  },
+  {
+   "start": 6.280000000000001,
+   "end": 6.539999999999999,
+   "word": "it's",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 6
+  },
+  {
+   "start": 6.539999999999999,
+   "end": 6.689999999999998,
+   "word": "so",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 6
+  },
+  {
+   "start": 6.689999999999998,
+   "end": 7.060000000000002,
+   "word": "fast,",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 6
+  },
+  {
+   "start": 7.060000000000002,
+   "end": 7.409999999999997,
+   "word": "with",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 6
+  },
+  {
+   "start": 7.409999999999997,
+   "end": 7.710000000000001,
+   "word": "almost",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 6
+  },
+  {
+   "start": 7.710000000000001,
+   "end": 7.840000000000003,
+   "word": "no",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 6
+  },
+  {
+   "start": 7.840000000000003,
+   "end": 8.280000000000001,
+   "word": "lag.",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 6
+  },
+  {
+   "start": 0.0799999999999983,
+   "end": 0.259999999999998,
+   "word": "The",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 7
+  },
+  {
+   "start": 0.259999999999998,
+   "end": 0.6799999999999997,
+   "word": "catch,",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 7
+  },
+  {
+   "start": 0.6799999999999997,
+   "end": 1.1699999999999946,
+   "word": "everyone",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 7
+  },
+  {
+   "start": 1.1699999999999946,
+   "end": 1.3499999999999943,
+   "word": "has",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 7
+  },
+  {
+   "start": 1.3499999999999943,
+   "end": 1.529999999999994,
+   "word": "to",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 7
+  },
+  {
+   "start": 1.529999999999994,
+   "end": 1.5899999999999963,
+   "word": "be",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 7
+  },
+  {
+   "start": 1.5899999999999963,
+   "end": 1.9899999999999949,
+   "word": "close",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 7
+  },
+  {
+   "start": 1.9899999999999949,
+   "end": 2.1299999999999955,
+   "word": "by,",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 7
+  },
+  {
+   "start": 2.1299999999999955,
+   "end": 2.25,
+   "word": "on",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 7
+  },
+  {
+   "start": 2.25,
+   "end": 2.4299999999999997,
+   "word": "the",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 7
+  },
+  {
+   "start": 2.4299999999999997,
+   "end": 2.6699999999999946,
+   "word": "same",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 7
+  },
+  {
+   "start": 2.6699999999999946,
+   "end": 3.3599999999999994,
+   "word": "network.",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 7
+  },
+  {
+   "start": 0.10999999999999943,
+   "end": 0.259999999999998,
+   "word": "But",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 8
+  },
+  {
+   "start": 0.259999999999998,
+   "end": 0.45999999999999375,
+   "word": "what",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 8
+  },
+  {
+   "start": 0.45999999999999375,
+   "end": 0.5599999999999952,
+   "word": "if",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 8
+  },
+  {
+   "start": 0.5599999999999952,
+   "end": 0.759999999999998,
+   "word": "your",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 8
+  },
+  {
+   "start": 0.759999999999998,
+   "end": 1.0599999999999952,
+   "word": "friend",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 8
+  },
+  {
+   "start": 1.0599999999999952,
+   "end": 1.1599999999999966,
+   "word": "is",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 8
+  },
+  {
+   "start": 1.1599999999999966,
+   "end": 1.259999999999998,
+   "word": "in",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 8
+  },
+  {
+   "start": 1.259999999999998,
+   "end": 1.6099999999999994,
+   "word": "another",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 8
+  },
+  {
+   "start": 1.6099999999999994,
+   "end": 2.019999999999996,
+   "word": "city,",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 8
+  },
+  {
+   "start": 2.019999999999996,
+   "end": 2.039999999999999,
+   "word": "on",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 8
+  },
+  {
+   "start": 2.039999999999999,
+   "end": 2.0799999999999983,
+   "word": "a",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 8
+  },
+  {
+   "start": 2.0799999999999983,
+   "end": 2.3900000000000006,
+   "word": "totally",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 8
+  },
+  {
+   "start": 2.3900000000000006,
+   "end": 2.799999999999997,
+   "word": "different",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 8
+  },
+  {
+   "start": 2.799999999999997,
+   "end": 3.230000000000004,
+   "word": "network,",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 8
+  },
+  {
+   "start": 3.230000000000004,
+   "end": 3.3999999999999915,
+   "word": "how",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 8
+  },
+  {
+   "start": 3.3999999999999915,
+   "end": 3.6499999999999915,
+   "word": "does",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 8
+  },
+  {
+   "start": 3.6499999999999915,
+   "end": 3.8599999999999994,
+   "word": "your",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 8
+  },
+  {
+   "start": 3.8599999999999994,
+   "end": 4.090000000000003,
+   "word": "data",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 8
+  },
+  {
+   "start": 4.090000000000003,
+   "end": 4.319999999999993,
+   "word": "find",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 8
+  },
+  {
+   "start": 4.319999999999993,
+   "end": 4.679999999999993,
+   "word": "them,",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 8
+  },
+  {
+   "start": 4.679999999999993,
+   "end": 5.140000000000001,
+   "word": "that's",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 8
+  },
+  {
+   "start": 5.140000000000001,
+   "end": 5.189999999999998,
+   "word": "part",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 8
+  },
+  {
+   "start": 5.189999999999998,
+   "end": 5.469999999999999,
+   "word": "2,",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 8
+  },
+  {
+   "start": 5.469999999999999,
+   "end": 5.840000000000003,
+   "word": "follow",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 8
+  },
+  {
+   "start": 5.840000000000003,
+   "end": 5.959999999999994,
+   "word": "so",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 8
+  },
+  {
+   "start": 5.959999999999994,
+   "end": 6.280000000000001,
+   "word": "you",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 8
+  },
+  {
+   "start": 6.280000000000001,
+   "end": 6.439999999999998,
+   "word": "don't",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 8
+  },
+  {
+   "start": 6.439999999999998,
+   "end": 6.679999999999993,
+   "word": "miss",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 8
+  },
+  {
+   "start": 6.679999999999993,
+   "end": 6.890000000000001,
+   "word": "it.",
+   "filler": false,
+   "soft_filler": false,
+   "scene": 8
+  }
+ ],
+ "overlays": [
+  {
+   "type": "title",
+   "scene": 8,
+   "text": "PART 2:\nData across networks",
+   "start": 4.2,
+   "end": 6.85,
+   "anim": "slide",
+   "style": "Punch",
+   "color": "yellow"
+  }
+ ],
+ "sfx": [
+  {
+   "scene": 5,
+   "path": "/Users/srirajdev/development/Content-Creation/VideoEditor/Brand Kit/sfx/pop.wav",
+   "at": 5.029999999999999,
+   "name": "pop"
+  },
+  {
+   "scene": 5,
+   "path": "/Users/srirajdev/development/Content-Creation/VideoEditor/Brand Kit/sfx/pop.wav",
+   "at": 8.31,
+   "name": "pop"
+  },
+  {
+   "scene": 5,
+   "path": "/Users/srirajdev/development/Content-Creation/VideoEditor/Brand Kit/sfx/pop.wav",
+   "at": 9.579999999999997,
+   "name": "pop"
+  }
+ ],
+ "grade": {
+  "look": "bright",
+  "vignette": false,
+  "grain": false
+ },
+ "audio": {
+  "clean": false,
+  "preview_music": "/Users/srirajdev/development/Content-Creation/VideoEditor/Brand Kit/music/Hyperfun.mp3",
+  "preview_music_start": 0
+ },
+ "post": {
+  "caption": "How did we play Mini Militia without internet? #networking #tech",
+  "cover_text": "NO INTERNET?\nSTILL PLAYING!",
+  "cover_time": 1.0
+ }
+}

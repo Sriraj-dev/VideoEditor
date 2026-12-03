@@ -1,0 +1,39 @@
+{
+  "title": "",
+  "bg": "none",
+  "dur": 16,
+  "actors": [
+    {
+      "x": 0.2111, "y": 0.9448, "size": 600, "stroke": 0.55, "color": "#F2F2F2", "enter": -5, "face": 1,
+      "hold": {"l": [172, 634], "r": [284, 638], "t1": 13.2, "ease": 0.35, "mask": [174, 538, 108, 196]},
+      "track": [
+        {"t": 0, "pose": {"head": -5}, "mood": "happy", "face": 1},
+        {"t": 1.85, "pose": {"head": 8}, "mood": "think"},
+        {"t": 4.65, "pose": {"head": -3, "torso": -2}, "mood": "wow", "dur": 0.25},
+        {"t": 10.6, "pose": {"head": -5}, "mood": "neutral"},
+        {"t": 11.5, "pose": {"head": -8}, "mood": "think"},
+        {"t": 13.2, "pose": "stand", "mood": "happy", "face": -1, "dur": 0.25}
+      ],
+      "say": [
+        {"t": 2.0, "dur": 2.7, "text": "How does AirDrop work?"},
+        {"t": 4.85, "dur": 5.65, "text": "1 GB in under a minute...\nno internet?!"}
+      ],
+      "walk": [{"t0": 13.35, "t1": 15.0, "x0": 0.2111, "x1": -0.25}]
+    },
+    {
+      "x": 0.7889, "y": 0.9448, "size": 600, "stroke": 0.55, "color": "#F2F2F2", "enter": -5, "face": -1,
+      "hold": {"l": [796, 638], "r": [908, 634], "t1": 13.2, "ease": 0.35, "mask": [798, 538, 108, 196]},
+      "track": [
+        {"t": 0, "pose": {"head": 5}, "mood": "happy", "face": -1},
+        {"t": 7.4, "pose": {"head": 3}, "mood": "wow"},
+        {"t": 10.6, "pose": {"head": 5}, "mood": "neutral"},
+        {"t": 11.25, "pose": {"head": -8}, "mood": "think"},
+        {"t": 13.2, "pose": "stand", "mood": "happy", "face": 1, "dur": 0.25}
+      ],
+      "say": [
+        {"t": 11.4, "dur": 1.65, "text": "Is it Bluetooth?"}
+      ],
+      "walk": [{"t0": 13.35, "t1": 15.0, "x0": 0.7889, "x1": 1.25}]
+    }
+  ]
+}

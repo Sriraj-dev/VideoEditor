@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AirDrop: Bluetooth to find, Wi-Fi to send storyboard</title>
+<style>
+:root{--bg:#0f0f12;--card:#1a1a20;--ink:#f2f2f2;--mute:#9a9aa6;--ok:#22c55e;--no:#ef4444;--acc:#facc15;--line:#2a2a33}
+@media (prefers-color-scheme: light){:root:not([data-theme=dark]){--bg:#f6f6f8;--card:#fff;--ink:#16161a;--mute:#5b5b66;--line:#e3e3e8}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 -apple-system,system-ui,sans-serif}
+header{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:14px 16px;display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+h1{font-size:19px;margin:0;flex:1;min-width:200px}.meta{color:var(--mute);font-size:13px}
+button{font:inherit;border:1px solid var(--line);background:var(--card);color:var(--ink);padding:8px 14px;border-radius:9px;cursor:pointer}
+button.ok{border-color:var(--ok)}button.no{border-color:var(--no)}button.big{background:var(--acc);color:#111;border:0;font-weight:700}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px;padding:16px;max-width:1400px;margin:auto}
+.card{background:var(--card);border:2px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+.card.approved{border-color:var(--ok)}.card.rejected{border-color:var(--no);opacity:.75}
+.thumbs{display:flex;gap:2px;background:#000}.thumbs img{flex:1;min-width:0;aspect-ratio:9/16;object-fit:cover}
+.body{padding:12px 14px;display:flex;flex-direction:column;gap:6px;flex:1}
+.top{display:flex;justify-content:space-between;align-items:baseline}.sid{font-weight:800;font-size:17px}.time{color:var(--mute);font-size:13px}
+.what{font-weight:600}dl{margin:0;display:grid;grid-template-columns:70px 1fr;gap:3px 8px;font-size:13.5px}dt{color:var(--mute)}dd{margin:0}
+textarea{width:100%;min-height:54px;background:transparent;color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:6px;font:inherit;font-size:13.5px}
+.row{display:flex;gap:8px}.row button{flex:1}.status{font-size:12.5px;color:var(--mute)}
+.toast{position:fixed;bottom:16px;left:50%;transform:translateX(-50%);background:#111;color:#fff;padding:10px 16px;border-radius:10px;display:none}
+.song{margin:0 16px;padding:12px 14px;border:1px dashed var(--line);border-radius:12px;max-width:1368px}
+@media (min-width:1400px){.song{margin:0 auto}}
+</style></head><body>
+<header><h1>AirDrop: Bluetooth to find, Wi-Fi to send <span class="meta">· 9 scenes · ~123s · How AirDrop / Quick Share share big files with no internet</span></h1>
+<span class="meta" id="count"></span>
+<button class="big" onclick="approveAll()">Approve All</button><button onclick="save(true)">Save answers</button></header>
+<div class="song">🎵 Song: to be picked</div>
+<div class="grid" id="grid"><div class="card" data-id="1"><div class="thumbs"><img src="img/s1_0.jpg?v=1795857041" alt=""><img src="img/s1_1.jpg?v=1795857041" alt=""><img src="img/s1_2.jpg?v=1795857041" alt=""></div><div class="body">
+<div class="top"><span class="sid">Scene 1</span><span class="time">0.0s – 16.0s</span></div>
+<div class="what">Hook: two stickmen sharing</div>
+<dl><dt>Cut</dt><dd>Split: animation top, you bottom</dd><dt>Text</dt><dd>Word captions</dd><dt>Effect</dt><dd>[character-animator] White thin stickmen on the dotted dark background, left and right, each holding a phone. Dotted line between the phones, a glowing white dot travels across (data). Left stickman&#x27;s bubble: &quot;How does AirDrop work?&quot; (2.0 s), it pops off, then &quot;1 GB in under a minute, with no internet?!&quot; (4.9 s). Right stickman answers with a bubble &quot;Is it Bluetooth?&quot; (11.4 s). On &quot;Before actually answering&quot; (13.2 s) both stickmen walk out; the phones stay.</dd><dt>Sound</dt><dd>Soft pop on each bubble</dd><dt>Music</dt><dd>Light techy music, low under the voice</dd></dl>
+<div class="status"></div>
+<div class="row"><button class="ok" onclick="setS('1','approved')">Approve</button><button class="no" onclick="setS('1','rejected')">Reject</button></div>
+<textarea placeholder="Notes for this scene..." oninput="note('1',this.value)"></textarea></div></div>
+<div class="card" data-id="2"><div class="thumbs"><img src="img/s2_0.jpg?v=1795857042" alt=""><img src="img/s2_1.jpg?v=1795857042" alt=""><img src="img/s2_2.jpg?v=1795857042" alt=""></div><div class="body">
+<div class="top"><span class="sid">Scene 2</span><span class="time">16.0s – 29.2s</span></div>
+<div class="what">Two phones, no internet, data cable</div>
+<dl><dt>Cut</dt><dd>Split: animation top, you bottom</dd><dt>Text</dt><dd>Word captions</dd><dt>Effect</dt><dd>[manim] Only the two phones left, in the same spots. Small crossed-out cloud &quot;No internet&quot;. On &quot;data cable&quot; (23.3 s) the dotted line goes away and a cable draws from the bottom of one phone to the bottom of the other; a dot zips along it. Label &quot;Data cable&quot;.</dd><dt>Sound</dt><dd>Click when the cable plugs in</dd><dt>Music</dt><dd>Light techy music, low under the voice</dd></dl>
+<div class="status"></div>
+<div class="row"><button class="ok" onclick="setS('2','approved')">Approve</button><button class="no" onclick="setS('2','rejected')">Reject</button></div>
+<textarea placeholder="Notes for this scene..." oninput="note('2',this.value)"></textarea></div></div>
+<div class="card" data-id="3"><div class="thumbs"><img src="img/s3_0.jpg?v=1795857043" alt=""><img src="img/s3_1.jpg?v=1795857043" alt=""><img src="img/s3_2.jpg?v=1795857043" alt=""></div><div class="body">
+<div class="top"><span class="sid">Scene 3</span><span class="time">29.2s – 44.3s</span></div>
+<div class="what">Bluetooth, low power</div>
+<dl><dt>Cut</dt><dd>Split: animation top, you bottom</dd><dt>Text</dt><dd>Word captions</dd><dt>Effect</dt><dd>[manim] On &quot;wireless&quot; (30.3 s) the cable is removed. A Bluetooth sign appears between the phones with a thin blue link. Above the phones, line icons pop in on your words: keyboard (41.1 s), mouse (41.8 s), speaker (42.2 s), label &quot;run for hours&quot;. They all go away at the end of the sentence (44.3 s).</dd><dt>Sound</dt><dd>Pop per icon</dd><dt>Music</dt><dd>Light techy music, low under the voice</dd></dl>
+<div class="status"></div>
+<div class="row"><button class="ok" onclick="setS('3','approved')">Approve</button><button class="no" onclick="setS('3','rejected')">Reject</button></div>
+<textarea placeholder="Notes for this scene..." oninput="note('3',this.value)"></textarea></div></div>
+<div class="card" data-id="4"><div class="thumbs"><img src="img/s4_0.jpg?v=1795857044" alt=""><img src="img/s4_1.jpg?v=1795857044" alt=""><img src="img/s4_2.jpg?v=1795857045" alt=""></div><div class="body">
+<div class="top"><span class="sid">Scene 4</span><span class="time">44.3s – 55.9s</span></div>
+<div class="what">Why Bluetooth is slow</div>
+<dl><dt>Cut</dt><dd>Split: animation top, you bottom</dd><dt>Text</dt><dd>Word captions</dd><dt>Effect</dt><dd>[manim] Small battery icon drains fast on &quot;consuming your battery&quot;. Then a slow trickle of dots on the thin Bluetooth link, badge &quot;~2 Mbps&quot; (52.1 s) and timer &quot;1 GB ≈ 1 hour&quot; (53.7 s).</dd><dt>Sound</dt><dd>-</dd><dt>Music</dt><dd>Light techy music, low under the voice</dd></dl>
+<div class="status"></div>
+<div class="row"><button class="ok" onclick="setS('4','approved')">Approve</button><button class="no" onclick="setS('4','rejected')">Reject</button></div>
+<textarea placeholder="Notes for this scene..." oninput="note('4',this.value)"></textarea></div></div>
+<div class="card" data-id="5"><div class="thumbs"><img src="img/s5_0.jpg?v=1795857045" alt=""><img src="img/s5_1.jpg?v=1795857046" alt=""><img src="img/s5_2.jpg?v=1795857046" alt=""></div><div class="body">
+<div class="top"><span class="sid">Scene 5</span><span class="time">55.9s – 74.3s</span></div>
+<div class="what">Router: a small LAN</div>
+<dl><dt>Cut</dt><dd>Split: animation top, you bottom</dd><dt>Text</dt><dd>Word captions</dd><dt>Effect</dt><dd>[manim] Bluetooth link fades. On &quot;The router&quot; (60.0 s) a small router pops up above the phones, making a triangle (router at the top). Wi-Fi links draw router → each phone. Dashed box &quot;Local Area Network&quot; (66.0 s). A glowing dot goes phone → router → phone a few times. Cloud far away stays crossed out (&quot;never goes to the internet&quot;, 72.6 s).</dd><dt>Sound</dt><dd>Pop when the router appears</dd><dt>Music</dt><dd>Light techy music, low under the voice</dd></dl>
+<div class="status"></div>
+<div class="row"><button class="ok" onclick="setS('5','approved')">Approve</button><button class="no" onclick="setS('5','rejected')">Reject</button></div>
+<textarea placeholder="Notes for this scene..." oninput="note('5',this.value)"></textarea></div></div>
+<div class="card" data-id="6"><div class="thumbs"><img src="img/s6_0.jpg?v=1795857047" alt=""><img src="img/s6_1.jpg?v=1795857047" alt=""><img src="img/s6_2.jpg?v=1795857047" alt=""></div><div class="body">
+<div class="top"><span class="sid">Scene 6</span><span class="time">74.3s – 80.9s</span></div>
+<div class="what">AirDrop combines the two</div>
+<dl><dt>Cut</dt><dd>Split: animation top, you bottom</dd><dt>Text</dt><dd>Word captions</dd><dt>Effect</dt><dd>[manim] On &quot;What is AirDrop doing?&quot; the router goes away. On &quot;combines these two technologies&quot; (78.2 s) a Bluetooth link comes up between the phones, then a Wi-Fi link appears next to it; labels &quot;Bluetooth&quot; + &quot;Wi-Fi&quot; and a small title &quot;AirDrop = both&quot;.</dd><dt>Sound</dt><dd>-</dd><dt>Music</dt><dd>Light techy music, low under the voice</dd></dl>
+<div class="status"></div>
+<div class="row"><button class="ok" onclick="setS('6','approved')">Approve</button><button class="no" onclick="setS('6','rejected')">Reject</button></div>
+<textarea placeholder="Notes for this scene..." oninput="note('6',this.value)"></textarea></div></div>
+<div class="card" data-id="7"><div class="thumbs"><img src="img/s7_0.jpg?v=1795857048" alt=""><img src="img/s7_1.jpg?v=1795857048" alt=""><img src="img/s7_2.jpg?v=1795857048" alt=""></div><div class="body">
+<div class="top"><span class="sid">Scene 7</span><span class="time">80.9s – 95.0s</span></div>
+<div class="what">Step 1: Bluetooth finds nearby devices</div>
+<dl><dt>Cut</dt><dd>Split: animation top, you bottom</dd><dt>Text</dt><dd>Word captions</dd><dt>Effect</dt><dd>[manim] Wi-Fi link hides. Your phone sends soft blue Bluetooth rings; a couple of extra faint phones around light up as they&#x27;re found (&quot;figure out what devices are around&quot;, 85.2 / 89.9 s). Label &quot;Bluetooth = find&quot;.</dd><dt>Sound</dt><dd>-</dd><dt>Music</dt><dd>Light techy music, low under the voice</dd></dl>
+<div class="status"></div>
+<div class="row"><button class="ok" onclick="setS('7','approved')">Approve</button><button class="no" onclick="setS('7','rejected')">Reject</button></div>
+<textarea placeholder="Notes for this scene..." oninput="note('7',this.value)"></textarea></div></div>
+<div class="card" data-id="8"><div class="thumbs"><img src="img/s8_0.jpg?v=1795857049" alt=""><img src="img/s8_1.jpg?v=1795857049" alt=""><img src="img/s8_2.jpg?v=1795857049" alt=""></div><div class="body">
+<div class="top"><span class="sid">Scene 8</span><span class="time">95.0s – 118.6s</span></div>
+<div class="what">Step 2: direct Wi-Fi channel, much faster</div>
+<dl><dt>Cut</dt><dd>Split: animation top, you bottom</dd><dt>Text</dt><dd>Word captions</dd><dt>Effect</dt><dd>[manim] On &quot;accept&quot; (95.0 s) both phones show a green tick. On &quot;special Wi-Fi Direct mode&quot; (98.8 s) both phones glow green and a wide glowing Wi-Fi channel grows between them, label &quot;Direct Wi-Fi link&quot;. On &quot;not over the Bluetooth&quot; (103.2 s) the thin Bluetooth link fades. Then lots of fast packets flow; on &quot;much more faster&quot; (116 s) a small compare: thin Bluetooth trickle vs wide Wi-Fi flood.</dd><dt>Sound</dt><dd>Whoosh on the fast packets</dd><dt>Music</dt><dd>Light techy music, low under the voice</dd></dl>
+<div class="status"></div>
+<div class="row"><button class="ok" onclick="setS('8','approved')">Approve</button><button class="no" onclick="setS('8','rejected')">Reject</button></div>
+<textarea placeholder="Notes for this scene..." oninput="note('8',this.value)"></textarea></div></div>
+<div class="card" data-id="9"><div class="thumbs"><img src="img/s9_0.jpg?v=1795857050" alt=""><img src="img/s9_1.jpg?v=1795857050" alt=""><img src="img/s9_2.jpg?v=1795857051" alt=""></div><div class="body">
+<div class="top"><span class="sid">Scene 9</span><span class="time">118.6s – 123.3s</span></div>
+<div class="what">Ending</div>
+<dl><dt>Cut</dt><dd>Split: animation top, you bottom</dd><dt>Text</dt><dd>Word captions</dd><dt>Effect</dt><dd>[manim] Summary card &quot;Bluetooth → find · Wi-Fi → send&quot; on &quot;combines both these technologies&quot;; your face stays below. Ends on &quot;that&#x27;s it&quot;.</dd><dt>Sound</dt><dd>-</dd><dt>Music</dt><dd>Light techy music, low under the voice</dd></dl>
+<div class="status"></div>
+<div class="row"><button class="ok" onclick="setS('9','approved')">Approve</button><button class="no" onclick="setS('9','rejected')">Reject</button></div>
+<textarea placeholder="Notes for this scene..." oninput="note('9',this.value)"></textarea></div></div></div>
+<div class="toast" id="toast"></div>
+<script>
+const KEY="sb-airdrop";
+let state={scenes:{}};
+try{state=JSON.parse(localStorage.getItem(KEY))||state}catch(e){}
+fetch("approvals.json?"+Date.now()).then(r=>r.ok?r.json():null).then(j=>{if(j&&j.scenes){state=j;paint()}}).catch(()=>{});
+function sc(id){return state.scenes[id]||(state.scenes[id]={status:"pending",notes:""})}
+function setS(id,s){sc(id).status=s;paint();save()}
+function note(id,v){sc(id).notes=v;save()}
+function approveAll(){document.querySelectorAll(".card").forEach(c=>{const s=sc(c.dataset.id);if(s.status!=="rejected")s.status="approved"});paint();save(true)}
+function paint(){let a=0,r=0,n=0;document.querySelectorAll(".card").forEach(c=>{const s=sc(c.dataset.id);c.className="card "+s.status;
+ c.querySelector(".status").textContent=s.status==="approved"?"✅ Approved":s.status==="rejected"?"❌ Rejected":"⏳ Waiting";
+ const t=c.querySelector("textarea");if(document.activeElement!==t)t.value=s.notes||"";
+ s.status==="approved"?a++:s.status==="rejected"?r++:n++});document.getElementById("count").textContent=`${a} approved · ${r} rejected · ${n} waiting`}
+let tm;function save(loud){state.saved_at=new Date().toISOString();try{localStorage.setItem(KEY,JSON.stringify(state))}catch(e){}
+ clearTimeout(tm);tm=setTimeout(()=>{fetch("/save",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(state)})
+ .then(r=>{if(!r.ok)throw 0;if(loud)toast("Saved ✓ Tell Claude it's done.")})
+ .catch(()=>{if(loud){const b=new Blob([JSON.stringify(state,null,1)],{type:"application/json"});const a=document.createElement("a");
+ a.href=URL.createObjectURL(b);a.download="approvals.json";a.click();toast("Server not running: downloaded approvals.json")}})},loud?0:400)}
+function toast(m){const t=document.getElementById("toast");t.textContent=m;t.style.display="block";setTimeout(()=>t.style.display="none",2600)}
+paint();
+</script></body></html>
